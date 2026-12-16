@@ -484,6 +484,7 @@
       modalTitle.innerHTML = 'الفيديو متاح على الرابط ده: <a href="' + esc(item.embed) + '" target="_blank" rel="noopener" style="color:#22d3ee">افتح الفيديو</a>';
     } else {
       modalVideo.hidden = false;
+      if (item.poster) modalVideo.poster = item.poster; else modalVideo.removeAttribute('poster');
       modalVideo.src = item.src;
       modalTitle.textContent = item.title || '';
       var p = modalVideo.play();
@@ -497,6 +498,7 @@
   function closeVideo() {
     modal.hidden = true;
     modalVideo.pause();
+    modalVideo.removeAttribute('poster');
     modalVideo.removeAttribute('src');
     modalVideo.load();
     document.body.style.overflow = '';
