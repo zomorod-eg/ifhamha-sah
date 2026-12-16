@@ -116,6 +116,8 @@
   .grid{display:grid;gap:14px;grid-template-columns:1fr}
   @media(min-width:640px){ .grid{grid-template-columns:repeat(auto-fill,minmax(280px,1fr))} }
   @media(min-width:1000px){ .grid{grid-template-columns:repeat(auto-fill,minmax(300px,1fr))} }
+  /* الفيديوهات: كارتين على الأكثر في الصف على الديسكتوب عشان الصورة المصغرة تبان كبيرة */
+  @media(min-width:700px){ #videos-grid{grid-template-columns:repeat(auto-fill,minmax(420px,1fr))} }
 
   .card{
     background:linear-gradient(180deg,var(--card),var(--navy-2));
