@@ -1,0 +1,270 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>افهمها صح مع كيمو</title>
+<meta name="description" content="مراجعات وحل وشرح، كل حاجة بسيطة ومرتبة.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="افهمها صح مع كيمو">
+<meta property="og:description" content="مراجعات وحل وشرح، كل حاجة بسيطة ومرتبة.">
+<meta property="og:image" content="https://zomorod-eg.github.io/ifhamha-sah/assets/cover.jpg">
+<meta property="og:url" content="https://zomorod-eg.github.io/ifhamha-sah/">
+<meta name="theme-color" content="#0f1b2d">
+<link rel="icon" href="assets/logo.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --navy:#0f1b2d;
+    --navy-2:#122240;
+    --card:#14243d;
+    --line:rgba(56,189,248,.22);
+    --cyan:#22d3ee;
+    --blue:#38bdf8;
+    --yellow:#facc15;
+    --orange:#fbbf24;
+    --text:#e8eef7;
+    --muted:#a8bad2;
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0;padding:0}
+  body{
+    background:var(--navy);
+    color:var(--text);
+    font-family:"Cairo","Segoe UI",Tahoma,Arial,sans-serif;
+    line-height:1.7;
+    -webkit-text-size-adjust:100%;
+    overflow-x:hidden;
+  }
+  body::before{
+    content:"";
+    position:fixed;
+    inset:0;
+    background:
+      radial-gradient(900px 420px at 80% -10%, rgba(34,211,238,.16), transparent 70%),
+      radial-gradient(700px 380px at 10% 0%, rgba(56,189,248,.12), transparent 70%);
+    pointer-events:none;
+    z-index:0;
+  }
+  .wrap{position:relative;z-index:1;width:100%;max-width:1000px;margin:0 auto;padding:0 18px}
+
+  /* ---------- header ---------- */
+  header.hero{padding:44px 0 26px;text-align:center}
+  .logo{width:104px;height:104px;display:block;margin:0 auto 14px;filter:drop-shadow(0 0 18px rgba(34,211,238,.35))}
+  h1{margin:0;font-size:clamp(28px,7vw,44px);font-weight:800;line-height:1.25;letter-spacing:-.5px}
+  h1 .yellow{color:var(--yellow)}
+  h1 .white{color:#fff;display:block;font-size:.72em;margin-top:2px}
+  .tagline{margin:14px auto 0;max-width:34ch;color:var(--muted);font-size:clamp(15px,3.9vw,18px)}
+
+  /* ---------- buttons ---------- */
+  .btn{
+    display:inline-flex;align-items:center;justify-content:center;gap:8px;
+    padding:12px 20px;border-radius:999px;font-family:inherit;font-size:16px;font-weight:700;
+    text-decoration:none;border:1px solid transparent;cursor:pointer;
+    transition:transform .15s ease, box-shadow .15s ease, background .15s ease;
+    max-width:100%;
+  }
+  .btn:active{transform:translateY(1px)}
+  .btn-cyan{
+    background:linear-gradient(180deg,var(--cyan),var(--blue));
+    color:#06263a;
+    box-shadow:0 8px 22px rgba(34,211,238,.28);
+  }
+  .btn-cyan:hover{box-shadow:0 10px 28px rgba(34,211,238,.42)}
+  .btn-ghost{
+    background:rgba(56,189,248,.08);
+    color:#cdeafd;
+    border-color:var(--line);
+  }
+  .btn-ghost:hover{background:rgba(56,189,248,.16)}
+  .btn[aria-disabled="true"]{
+    background:rgba(168,186,210,.10);
+    color:#93a7c0;
+    border:1px dashed rgba(168,186,210,.35);
+    box-shadow:none;
+    cursor:not-allowed;
+  }
+  .hero-actions{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-top:24px}
+
+  /* ---------- sections ---------- */
+  main{padding-bottom:10px}
+  section{margin:34px 0}
+  .sec-head{display:flex;align-items:center;gap:10px;margin-bottom:14px}
+  .sec-head h2{margin:0;font-size:clamp(20px,5vw,26px);color:var(--yellow);font-weight:800}
+  .sec-head .bar{height:3px;flex:1;border-radius:3px;background:linear-gradient(90deg,rgba(34,211,238,.55),transparent)}
+
+  .grid{display:grid;gap:16px;grid-template-columns:1fr}
+  @media(min-width:720px){ .grid{grid-template-columns:1fr 1fr} }
+
+  .card{
+    background:linear-gradient(180deg,var(--card),var(--navy-2));
+    border:1px solid var(--line);
+    border-radius:18px;
+    padding:18px;
+    display:flex;flex-direction:column;gap:10px;
+    box-shadow:0 10px 30px rgba(3,10,22,.35);
+    min-width:0;
+  }
+  .card-top{display:flex;align-items:center;gap:12px}
+  .icon{width:46px;height:46px;flex:0 0 46px;border-radius:12px;display:grid;place-items:center;background:rgba(34,211,238,.10);border:1px solid var(--line)}
+  .icon svg{width:26px;height:26px}
+  .card h3{margin:0;font-size:18px;font-weight:700;color:#fff;line-height:1.4}
+  .card p{margin:0;color:var(--muted);font-size:15px}
+  .chip{
+    align-self:flex-start;font-size:12.5px;font-weight:700;padding:3px 11px;border-radius:999px;
+    background:rgba(250,204,21,.14);color:var(--yellow);border:1px solid rgba(250,204,21,.35);
+  }
+  .chip.live{background:rgba(34,211,238,.14);color:var(--cyan);border-color:rgba(34,211,238,.4)}
+  .card .btn{margin-top:auto;width:100%}
+
+  /* ---------- video ---------- */
+  .video-card{padding:14px}
+  .video-frame{
+    width:100%;border-radius:14px;overflow:hidden;background:#000;border:1px solid var(--line);
+    line-height:0;
+  }
+  video{display:block;width:100%;height:auto;max-height:70vh;background:#000}
+  .video-meta{padding:4px 4px 0}
+  .video-meta h3{font-size:17px;margin:0 0 4px}
+  .video-meta p{font-size:14.5px}
+
+  /* ---------- footer ---------- */
+  footer{
+    margin-top:40px;padding:26px 0 34px;text-align:center;
+    border-top:1px solid rgba(56,189,248,.15);color:var(--muted);font-size:14px;
+  }
+  footer .fb{
+    display:inline-flex;align-items:center;gap:8px;color:#cdeafd;text-decoration:none;
+    padding:9px 16px;border-radius:999px;border:1px solid var(--line);background:rgba(56,189,248,.08);
+    font-weight:700;margin-bottom:14px;
+  }
+  footer .fb:hover{background:rgba(56,189,248,.16)}
+  footer .fb svg{width:18px;height:18px}
+  footer small{display:block;opacity:.8}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <svg class="logo" viewBox="0 0 64 64" role="img" aria-label="شعار افهمها صح: مخ جوه لمبة بعلامة صح">
+      <defs>
+        <linearGradient id="bulbGrad" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0" stop-color="#38bdf8"/>
+          <stop offset="1" stop-color="#22d3ee"/>
+        </linearGradient>
+      </defs>
+      <path d="M32 5.5a16.5 16.5 0 0 0-9.9 29.7c1.6 1.3 2.7 3.1 3 5l.2 1.4h13.4l.2-1.4c.3-1.9 1.4-3.7 3-5A16.5 16.5 0 0 0 32 5.5z"
+            fill="none" stroke="url(#bulbGrad)" stroke-width="3.4" stroke-linejoin="round"/>
+      <path d="M25.6 45.6h12.8M27 51.4h11M29.4 57.2h5.2"
+            fill="none" stroke="#22d3ee" stroke-width="3.2" stroke-linecap="round"/>
+      <path d="M32 16.4c-2.7-2.3-6.6-1.4-7.6 1.7-2.9.2-4.6 3.3-3 5.6-2 2-1.2 5.2 1.3 6.3-.4 2.9 2.3 5.1 4.9 4.3 1 .9 2.6 1.3 4 .7"
+            fill="none" stroke="#facc15" stroke-width="2.1" stroke-linecap="round"/>
+      <path d="M32 16.4c2.7-2.3 6.6-1.4 7.6 1.7 2.9.2 4.6 3.3 3 5.6 2 2 1.2 5.2-1.3 6.3.4 2.9-2.3 5.1-4.9 4.3-1 .9-2.6 1.3-4 .7"
+            fill="none" stroke="#facc15" stroke-width="2.1" stroke-linecap="round"/>
+      <path d="M32 16.4v17.6" fill="none" stroke="#facc15" stroke-width="2.1" stroke-linecap="round"/>
+      <circle cx="48" cy="47.5" r="10.5" fill="#0f1b2d" stroke="#facc15" stroke-width="2.6"/>
+      <path d="M43.4 47.8l3.5 3.5 6.2-6.9" fill="none" stroke="#facc15" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    </svg>
+
+    <h1><span class="yellow">افهمها صح</span><span class="white">مع كيمو</span></h1>
+    <p class="tagline">مراجعات وحل وشرح، كل حاجة بسيطة ومرتبة.</p>
+
+    <div class="hero-actions">
+      <a class="btn btn-cyan" href="#files">الملفات</a>
+      <a class="btn btn-ghost" href="#videos">الفيديوهات</a>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <section id="files" aria-labelledby="files-title">
+    <div class="sec-head">
+      <h2 id="files-title">الملفات</h2>
+      <span class="bar" aria-hidden="true"></span>
+    </div>
+
+    <div class="grid">
+      <article class="card" id="file-card">
+        <div class="card-top">
+          <span class="icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="#22d3ee" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/>
+              <path d="M14 3v5h5"/>
+              <path d="M9 13h6M9 17h4"/>
+            </svg>
+          </span>
+          <h3>ملف الـ100 سؤال</h3>
+        </div>
+        <span class="chip" id="file-status">قريبًا</span>
+        <p>100 سؤال علوم لأولى إعدادي، بالحل خطوة خطوة ومرتبين على المنهج.</p>
+        <a class="btn btn-cyan" id="file-link" aria-disabled="true" role="link">تحميل الملف</a>
+      </article>
+    </div>
+  </section>
+
+  <section id="videos" aria-labelledby="videos-title">
+    <div class="sec-head">
+      <h2 id="videos-title">فيديوهات</h2>
+      <span class="bar" aria-hidden="true"></span>
+    </div>
+
+    <div class="grid">
+      <article class="card video-card">
+        <div class="video-frame">
+          <video controls preload="metadata" playsinline
+                 poster="video/paper-v1-poster.jpg"
+                 src="video/paper-v1.mp4">
+            المتصفح بتاعك مش بيدعم تشغيل الفيديو.
+            <a href="video/paper-v1.mp4">حمّل الفيديو من هنا</a>.
+          </video>
+        </div>
+        <div class="video-meta">
+          <h3>أصعب سؤال في منهج أولى إعدادي علوم</h3>
+          <p>الحل كامل خطوة خطوة على ورقة الوزارة.</p>
+        </div>
+      </article>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <a class="fb" href="https://www.facebook.com/profile.php?id=61597490767734" target="_blank" rel="noopener">
+      <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+        <path d="M22 12a10 10 0 1 0-11.6 9.9v-7H7.9V12h2.5V9.8c0-2.5 1.5-3.9 3.7-3.9 1.1 0 2.2.2 2.2.2v2.4h-1.2c-1.2 0-1.6.8-1.6 1.6V12h2.7l-.4 2.9h-2.3v7A10 10 0 0 0 22 12z"/>
+      </svg>
+      صفحة افهمها صح مع كيمو على فيسبوك
+    </a>
+    <small>افهمها صح مع كيمو — مراجعات وحل وشرح.</small>
+  </div>
+</footer>
+
+<script>
+  // كارت ملف الـ100 سؤال: يتفتح لوحده أول ما الملف يتحط في الريبو
+  (function () {
+    var PDF = 'files/science-100-questions-g7-term1.pdf';
+    var link = document.getElementById('file-link');
+    var chip = document.getElementById('file-status');
+    var card = document.getElementById('file-card');
+    if (!link || !chip) return;
+
+    fetch(PDF, { method: 'HEAD', cache: 'no-store' })
+      .then(function (res) {
+        if (!res.ok) return;
+        link.href = PDF;
+        link.removeAttribute('aria-disabled');
+        link.setAttribute('download', '');
+        chip.textContent = 'متاح الآن';
+        chip.classList.add('live');
+        card.classList.add('ready');
+      })
+      .catch(function () { /* لسه مش موجود */ });
+  })();
+</script>
+</body>
+</html>
