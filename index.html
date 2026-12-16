@@ -96,7 +96,7 @@
   .sec-head .bar{height:3px;flex:1;border-radius:3px;background:linear-gradient(90deg,rgba(34,211,238,.55),transparent)}
 
   .grid{display:grid;gap:16px;grid-template-columns:1fr}
-  @media(min-width:720px){ .grid{grid-template-columns:1fr 1fr} }
+  @media(min-width:720px){ .grid{grid-template-columns:repeat(auto-fit,minmax(300px,1fr))} }
 
   .card{
     background:linear-gradient(180deg,var(--card),var(--navy-2));
@@ -118,6 +118,15 @@
   }
   .chip.live{background:rgba(34,211,238,.14);color:var(--cyan);border-color:rgba(34,211,238,.4)}
   .card .btn{margin-top:auto;width:100%}
+
+  /* كارت الملفات: سطر واحد واسع على الديسكتوب */
+  @media(min-width:720px){
+    #file-card{flex-direction:row;align-items:center;gap:20px}
+    #file-card .card-top{flex:0 0 auto;order:1}
+    #file-card p{flex:1 1 auto;order:2;margin:0}
+    #file-card .chip{order:3;flex:0 0 auto;align-self:center}
+    #file-card .btn{order:4;flex:0 0 auto;width:auto;margin:0;padding:12px 28px}
+  }
 
   /* ---------- video ---------- */
   .video-card{padding:14px}
