@@ -23,6 +23,15 @@ window.IFHAMHA = {
       pages: 24,
       href: 'https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v1/science-100-questions-g7-term1.pdf',
       badge: 'متاح الآن'
+    },
+    {
+      id: 'english-g8-term1-8q',
+      title: 'منهج اللغة الإنجليزية — 8 أسئلة صعبة مع الإجابات (الترم الأول)',
+      desc: 'ورقة مراجعة إنجليزي لتانية إعدادي: 8 أسئلة اختيار من متعدد وتصحيح الخطأ، بالإجابات والشرح.',
+      subject: 'إنجليزي',
+      level: 'تانية إعدادي',
+      href: 'https://i.ibb.co/j9vZbYQW/image-29048a30.jpg',
+      badge: 'متاح الآن'
     }
   ],
 
