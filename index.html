@@ -217,6 +217,9 @@
   .modal[hidden]{display:none}
   .modal-box{position:relative;width:100%;max-width:900px}
   .modal-box video{width:100%;max-height:80vh;border-radius:14px;background:#000;display:block}
+  .modal-box iframe{width:100%;aspect-ratio:16/9;max-height:80vh;border:0;border-radius:14px;background:#000;display:block}
+  .modal-box iframe[hidden]{display:none}
+  .modal-box video[hidden]{display:none}
   .modal-close{
     position:absolute;top:-44px;inset-inline-end:0;
     width:36px;height:36px;border-radius:50%;border:1px solid var(--line);
@@ -312,6 +315,9 @@
   <div class="modal-box" role="dialog" aria-modal="true" aria-labelledby="modal-title">
     <button class="modal-close" id="modal-close" type="button" aria-label="اقفل الفيديو">&times;</button>
     <video id="modal-video" controls playsinline preload="none"></video>
+    <iframe id="modal-iframe" hidden title="مشغل الفيديو" src=""
+      allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+      referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
     <p class="modal-title" id="modal-title"></p>
   </div>
 </div>
@@ -482,19 +488,36 @@
   /* ---------------- مشغل الفيديو ---------------- */
   var modal = document.getElementById('modal');
   var modalVideo = document.getElementById('modal-video');
+  var modalIframe = document.getElementById('modal-iframe');
   var modalTitle = document.getElementById('modal-title');
   var modalClose = document.getElementById('modal-close');
   var lastFocus = null;
+
+  /* يحوّل لينك يوتيوب (youtu.be أو watch?v= أو shorts) لرابط embed */
+  function youtubeEmbed(url) {
+    var m = String(url || '').match(/(?:youtu\.be\/|[?&]v=|\/embed\/|\/shorts\/)([A-Za-z0-9_-]{11})/);
+    return m ? 'https://www.youtube.com/embed/' + m[1] + '?rel=0&modestbranding=1&playsinline=1&autoplay=1' : '';
+  }
 
   function openVideo(index) {
     var item = videos[index];
     if (!item) return;
     lastFocus = document.activeElement;
     if (item.embed) {
+      var yt = youtubeEmbed(item.embed);
       modalVideo.removeAttribute('src');
       modalVideo.hidden = true;
-      modalTitle.innerHTML = 'الفيديو متاح على الرابط ده: <a href="' + esc(item.embed) + '" target="_blank" rel="noopener" style="color:#22d3ee">افتح الفيديو</a>';
+      if (yt) {
+        modalIframe.hidden = false;
+        modalIframe.title = item.title || 'مشغل الفيديو';
+        modalIframe.src = yt;
+        modalTitle.textContent = item.title || '';
+      } else {
+        modalIframe.hidden = true;
+        modalTitle.innerHTML = 'الفيديو متاح على الرابط ده: <a href="' + esc(item.embed) + '" target="_blank" rel="noopener" style="color:#22d3ee">افتح الفيديو</a>';
+      }
     } else {
+      modalIframe.hidden = true;
       modalVideo.hidden = false;
       if (item.poster) modalVideo.poster = item.poster; else modalVideo.removeAttribute('poster');
       modalVideo.src = item.src;
@@ -509,6 +532,8 @@
 
   function closeVideo() {
     modal.hidden = true;
+    modalIframe.hidden = true;
+    modalIframe.removeAttribute('src');
     modalVideo.pause();
     modalVideo.removeAttribute('poster');
     modalVideo.removeAttribute('src');

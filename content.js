@@ -11,7 +11,7 @@ window.IFHAMHA = {
      subject : المادة (بتظهر كـ chip، وبتتجمّع منها أزرار الفلتر)
      level   : الصف / المستوى
      pages   : عدد الصفحات
-     href    : مسار الملف جوه الريبو، أو '' لو لسه مش جاهز
+     href    : لينك الملف (أصل في Release أو أي لينك مباشر)، أو '' لو لسه مش جاهز
   */
   files: [
     {
@@ -21,7 +21,7 @@ window.IFHAMHA = {
       subject: 'علوم',
       level: 'أولى إعدادي',
       pages: 24,
-      href: 'files/science-100-questions-g7-term1.pdf',
+      href: 'https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v1/science-100-questions-g7-term1.pdf',
       badge: 'متاح الآن'
     }
   ],
@@ -40,8 +40,8 @@ window.IFHAMHA = {
       subject: 'علوم',
       level: 'أولى إعدادي',
       poster: 'video/paper-v1-poster.jpg',
-      src: 'video/paper-v1.mp4',
-      embed: '',
+      src: '',
+      embed: 'https://youtu.be/fSUpckkPXIs',
       duration: '1:20',
       badge: ''
     }
