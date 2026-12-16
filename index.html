@@ -80,6 +80,13 @@
     border-color:var(--line);
   }
   .btn-ghost:hover{background:rgba(56,189,248,.16)}
+  .btn-yellow{
+    background:linear-gradient(180deg,#facc15,#e8b90b);
+    color:#17233a;
+    box-shadow:0 8px 22px rgba(250,204,21,.26);
+  }
+  .btn-yellow:hover{box-shadow:0 10px 28px rgba(250,204,21,.38)}
+  .dl-note{margin:12px auto 0;max-width:34ch;font-size:12.5px;color:var(--muted);text-align:center;line-height:1.6}
   .btn[aria-disabled="true"]{
     background:rgba(168,186,210,.10);
     color:#93a7c0;
@@ -249,7 +256,12 @@
     <div class="hero-actions">
       <a class="btn btn-cyan" href="#files">الملفات</a>
       <a class="btn btn-ghost" href="#videos">الفيديوهات</a>
+      <a class="btn btn-yellow" href="https://zomorod-eg.github.io/ifhamha-app/ifhamha.apk" download="ifhamha.apk" rel="noopener">
+        <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3.5v11"/><path d="M7.5 10.5 12 15l4.5-4.5"/><path d="M5 19.5h14"/></svg>
+        حمّل التطبيق
+      </a>
     </div>
+    <p class="dl-note">للأندرويد — لو ظهرت رسالة «مصدر غير معروف» اسمح بيها.</p>
   </div>
 </header>
 
