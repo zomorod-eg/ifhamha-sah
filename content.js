@@ -344,6 +344,16 @@ window.IFHAMHA = {
       badge: 'متاح الآن'
     },
     {
+      id: 'math-g8-term1-revision',
+      title: 'مراجعة نهائية',
+      desc: 'مراجعة نهائية على الترم الأول — كل وحدة في صفحتين مع أمثلة محلولة سريعة.',
+      subject: 'رياضيات',
+      level: 'تانية إعدادي',
+      pages: 8,
+      href: 'https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v29/math-g8-term1-revision.pdf',
+      badge: 'متاح الآن'
+    },
+    {
       id: 'social-g8-term1-unit1',
       title: 'الوحدة ١: الملاحم الطبيعية لقارتي آسيا وأوروبا',
       desc: 'الملاحم الطبيعية لقارتي آسيا وأوروبا — مذاكرة مركزة وامتحان على الوحدة بالإجابات.',
