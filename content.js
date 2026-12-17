@@ -394,6 +394,16 @@ window.IFHAMHA = {
       badge: 'متاح الآن'
     },
     {
+      id: 'social-g9-term1-revision',
+      title: 'المراجعة النهائية على الترم كله',
+      desc: 'الوحدات الأربع كلها: التعريفات والأرقام والتواريخ والفروق وأهم نقاط الامتحان، وبعدها ٣ امتحانات شاملة بنماذج الإجابة.',
+      subject: 'دراسات',
+      level: 'ثالثة إعدادي',
+      pages: 16,
+      href: 'https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v31/social-g9-term1-revision.pdf',
+      badge: 'متاح الآن'
+    },
+    {
       id: 'math-g8-term1-unit2',
       title: 'الوحدة ٢: الجبر والتحليل',
       desc: 'الجبر والتحليل — مذاكرة مركزة وامتحان على الوحدة بالإجابات.',
