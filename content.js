@@ -185,12 +185,12 @@ window.IFHAMHA = {
     },
     {
       id: 'math-g8-term1-unit1',
-      title: 'الوحدة ١: الأعداد الحقيقية',
-      desc: 'الأعداد الحقيقية والعمليات عليها — مذاكرة مركزة وامتحان على الوحدة بالإجابات.',
+      title: 'الوحدة ١: الأعداد والعمليات عليها',
+      desc: 'الأعداد والعمليات عليها — مذاكرة مركزة وامتحان على الوحدة بالإجابات.',
       subject: 'رياضيات',
       level: 'تانية إعدادي',
-      pages: 17,
-      href: 'https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v10/math-g8-term1-unit1.pdf',
+      pages: 14,
+      href: 'https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v26/math-g8-term1-unit1.pdf',
       badge: 'متاح الآن'
     },
     {
@@ -255,12 +255,22 @@ window.IFHAMHA = {
     },
     {
       id: 'math-g8-term1-unit2',
-      title: 'الوحدة ٢: الجبر — التحليل',
-      desc: 'التحليل بإخراج العامل المشترك الأكبر وتحليل المقدار الثلاثي — مذاكرة مركزة وامتحان على الوحدة بالإجابات.',
+      title: 'الوحدة ٢: الجبر والتحليل',
+      desc: 'الجبر والتحليل — مذاكرة مركزة وامتحان على الوحدة بالإجابات.',
       subject: 'رياضيات',
       level: 'تانية إعدادي',
-      pages: 16,
-      href: 'https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v11/math-g8-term1-unit2.pdf',
+      pages: 14,
+      href: 'https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v26/math-g8-term1-unit2.pdf',
+      badge: 'متاح الآن'
+    },
+    {
+      id: 'math-g8-term1-unit3',
+      title: 'الوحدة ٣: الهندسة',
+      desc: 'الهندسة — مذاكرة مركزة وامتحان على الوحدة بالإجابات.',
+      subject: 'رياضيات',
+      level: 'تانية إعدادي',
+      pages: 14,
+      href: 'https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v26/math-g8-term1-unit3.pdf',
       badge: 'متاح الآن'
     },
     {
