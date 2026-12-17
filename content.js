@@ -212,6 +212,16 @@ window.IFHAMHA = {
       pages: 13,
       href: 'https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v15/science-g9-term1-unit3.pdf',
       badge: 'متاح الآن'
+    },
+    {
+      id: 'science-g9-term1-unit4',
+      title: 'الوحدة ٤: تاريخ كوكب الأرض',
+      desc: 'السجل الحفري وتاريخ كوكب الأرض — مذاكرة مركزة وامتحان على الوحدة بالإجابات.',
+      subject: 'علوم',
+      level: 'ثالثة إعدادي',
+      pages: 11,
+      href: 'https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v16/science-g9-term1-unit4.pdf',
+      badge: 'متاح الآن'
     }
   ],
 
