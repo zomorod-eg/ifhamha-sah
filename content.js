@@ -489,7 +489,7 @@ window.IFHAMHA = {
       desc: 'القصص والحكايات: قراءة وكتابة وقواعد ومفردات، بنماذج إجابة كاملة.',
       subject: 'إنجليزي',
       level: 'ثالثة إعدادي',
-      pages: 11,
+      pages: 10,
       href: 'https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v33/english-g9-term1-unit6.pdf',
       badge: 'متاح الآن'
     },
@@ -555,11 +555,11 @@ window.IFHAMHA = {
     },
     {
       id: 'english-g9-term1-revision',
-      title: 'المراجعة النهائية على الوحدات ١–٤ (Final Revision)',
-      desc: 'القواعد الأربعة في صفحة، بنك كلمات الوحدات الأربع، وامتحان كامل بنموذج الإجابة.',
+      title: 'المراجعة النهائية على الوحدات ١–٦ (Final Revision)',
+      desc: 'الوحدات الستة في مراجعة واحدة: القواعد كلها، بنك كلمات، وامتحان كامل بنموذج الإجابة.',
       subject: 'إنجليزي',
       level: 'ثالثة إعدادي',
-      pages: 11,
+      pages: 15,
       href: 'https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v33/english-g9-term1-revision.pdf',
       badge: 'متاح الآن'
     },
