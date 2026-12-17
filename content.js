@@ -524,6 +524,16 @@ window.IFHAMHA = {
       badge: 'متاح الآن'
     },
     {
+      id: 'arabic-g9-term1-revision',
+      title: 'مراجعة الترم الأول',
+      desc: 'ملخصات الوحدات ١–٣ والمشتقات الستة والإملاء، وبعدها امتحان تجريبي بمفتاح الإجابة.',
+      subject: 'عربي',
+      level: 'ثالثة إعدادي',
+      pages: 13,
+      href: 'https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v34/arabic-g9-term1-revision.pdf',
+      badge: 'متاح الآن'
+    },
+    {
       id: 'arabic-g8-term1-unit1',
       title: 'الوحدة ١: انتمائي قوّتي',
       desc: 'مذاكرة كاملة من كتاب الوزارة — قواعد ونصوص وقراءة، وامتحان على الوحدة بالإجابات.',
