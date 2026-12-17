@@ -15,6 +15,26 @@ window.IFHAMHA = {
   */
   files: [
     {
+      id: 'daqahlia-math-g7-term1-with-answers',
+      title: 'نماذج الدقهلية الاسترشادية — بالإجابات',
+      desc: 'نماذج رياضيات أولى إعدادي الاسترشادية (الدقهلية) — الترم الأول، مع الإجابات كاملة، ومنسّقة للطباعة.',
+      subject: 'رياضيات',
+      level: 'أولى إعدادي',
+      pages: 45,
+      href: 'https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v40/daqahlia-math-g7-term1-with-answers.pdf',
+      badge: 'جديد'
+    },
+    {
+      id: 'daqahlia-math-g7-term1-without-answers',
+      title: 'نماذج الدقهلية الاسترشادية — بدون إجابات',
+      desc: 'نفس النماذج الاسترشادية (الدقهلية) لرياضيات أولى إعدادي — الترم الأول، من غير إجابات، عشان تحل وتصحّح بعدها.',
+      subject: 'رياضيات',
+      level: 'أولى إعدادي',
+      pages: 38,
+      href: 'https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v40/daqahlia-math-g7-term1-without-answers.pdf',
+      badge: 'جديد'
+    },
+    {
       id: 'science-100-questions-g7-term1',
       title: 'ملف الـ100 سؤال',
       desc: '100 سؤال علوم لأولى إعدادي، بالحل خطوة خطوة ومرتبين على المنهج.',
