@@ -104,6 +104,16 @@ window.IFHAMHA = {
       badge: 'متاح الآن'
     },
     {
+      id: 'math-g7-term1-unit4',
+      title: 'الوحدة ٤: الإحصاء',
+      desc: 'الإحصاء — مذاكرة مركزة وامتحان على الوحدة بالإجابات.',
+      subject: 'رياضيات',
+      level: 'أولى إعدادي',
+      pages: 13,
+      href: 'https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v23/math-g7-term1-unit4.pdf',
+      badge: 'متاح الآن'
+    },
+    {
       id: 'math-g9-term1-unit1',
       title: 'الوحدة ١: القوى والمعادلات الأسية',
       desc: 'القوى والأسس وقوة القوة والأس السالب والمعادلات الأسية — مذاكرة مركزة وامتحان الوحدة بالإجابات.',
