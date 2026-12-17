@@ -49,8 +49,8 @@ window.IFHAMHA = {
       desc: 'تركيب الذرة، الجدول الدوري، المادة وخواصها، والروابط الكيميائية — مذاكرة مركزة وامتحان شامل.',
       subject: 'علوم',
       level: 'أولى إعدادي',
-      pages: 14,
-      href: 'https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v3/science-g7-term1-unit1.pdf',
+      pages: 15,
+      href: 'https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v18/science-g7-term1-unit1.pdf',
       badge: 'متاح الآن'
     },
     {
@@ -59,8 +59,8 @@ window.IFHAMHA = {
       desc: 'القوى الكهربية والمغناطيسية والجاذبية — مذاكرة مركزة وامتحان شامل.',
       subject: 'علوم',
       level: 'أولى إعدادي',
-      pages: 15,
-      href: 'https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v3/science-g7-term1-unit2.pdf',
+      pages: 16,
+      href: 'https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v18/science-g7-term1-unit2.pdf',
       badge: 'متاح الآن'
     },
     {
@@ -69,8 +69,8 @@ window.IFHAMHA = {
       desc: 'الخلايا والحياة وعمليات الكائنات الحية — مذاكرة مركزة وامتحان شامل.',
       subject: 'علوم',
       level: 'أولى إعدادي',
-      pages: 17,
-      href: 'https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v3/science-g7-term1-unit3.pdf',
+      pages: 18,
+      href: 'https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v18/science-g7-term1-unit3.pdf',
       badge: 'متاح الآن'
     },
     {
@@ -80,7 +80,7 @@ window.IFHAMHA = {
       subject: 'علوم',
       level: 'أولى إعدادي',
       pages: 14,
-      href: 'https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v3/science-g7-term1-unit4.pdf',
+      href: 'https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v18/science-g7-term1-unit4.pdf',
       badge: 'متاح الآن'
     },
     {
@@ -89,8 +89,8 @@ window.IFHAMHA = {
       desc: 'النسبة والتناسب ومقياس الرسم والضرب التبادلي — مذاكرة مركزة وامتحان على الوحدة بالإجابات.',
       subject: 'رياضيات',
       level: 'أولى إعدادي',
-      pages: 21,
-      href: 'https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v4/math-g7-term1-unit1.pdf',
+      pages: 22,
+      href: 'https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v18/math-g7-term1-unit1.pdf',
       badge: 'متاح الآن'
     },
     {
@@ -99,18 +99,18 @@ window.IFHAMHA = {
       desc: 'التعبيرات والحدود الجبرية والعمليات عليها — مذاكرة مركزة وامتحان على الوحدة بالإجابات.',
       subject: 'رياضيات',
       level: 'أولى إعدادي',
-      pages: 18,
-      href: 'https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v7/math-g7-term1-unit2.pdf',
+      pages: 19,
+      href: 'https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v18/math-g7-term1-unit2.pdf',
       badge: 'متاح الآن'
     },
     {
       id: 'math-g9-term1-unit1',
-      title: 'الوحدة ١: الأعداد والعمليات عليها — القوى',
-      desc: 'القوى والأسس وقوة القوة والأس السالب — مذاكرة مركزة وامتحان الوحدة (31 سؤال) بالإجابات.',
+      title: 'الوحدة ١: القوى والمعادلات الأسية',
+      desc: 'القوى والأسس وقوة القوة والأس السالب والمعادلات الأسية — مذاكرة مركزة وامتحان الوحدة بالإجابات.',
       subject: 'رياضيات',
       level: 'ثالثة إعدادي',
-      pages: 12,
-      href: 'https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v12/math-g9-term1-unit1.pdf',
+      pages: 10,
+      href: 'https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v17/math-g9-term1-unit1.pdf',
       badge: 'متاح الآن'
     },
     {
@@ -120,7 +120,7 @@ window.IFHAMHA = {
       subject: 'علوم',
       level: 'ثالثة إعدادي',
       pages: 16,
-      href: 'https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v15/science-g9-term1-unit1.pdf',
+      href: 'https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v19/science-g9-term1-unit1.pdf',
       badge: 'متاح الآن'
     },
     {
@@ -150,7 +150,7 @@ window.IFHAMHA = {
       subject: 'علوم',
       level: 'ثالثة إعدادي',
       pages: 14,
-      href: 'https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v15/science-g9-term1-unit2.pdf',
+      href: 'https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v17/science-g9-term1-unit2.pdf',
       badge: 'متاح الآن'
     },
     {
@@ -175,12 +175,12 @@ window.IFHAMHA = {
     },
     {
       id: 'math-g9-term1-unit2',
-      title: 'الوحدة ٢: الدالة التربيعية',
-      desc: 'الدالة التربيعية ورأس المنحنى واتجاه الفتح — مذاكرة مركزة وامتحان على الوحدة بالإجابات.',
+      title: 'الوحدة ٢: الدالة التربيعية والكسور الجبرية',
+      desc: 'الدالة التربيعية ورأس المنحنى والكسور الجبرية — مذاكرة مركزة وامتحان على الوحدة بالإجابات.',
       subject: 'رياضيات',
       level: 'ثالثة إعدادي',
-      pages: 24,
-      href: 'https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v12/math-g9-term1-unit2.pdf',
+      pages: 20,
+      href: 'https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v17/math-g9-term1-unit2.pdf',
       badge: 'متاح الآن'
     },
     {
@@ -210,7 +210,7 @@ window.IFHAMHA = {
       subject: 'علوم',
       level: 'ثالثة إعدادي',
       pages: 13,
-      href: 'https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v15/science-g9-term1-unit3.pdf',
+      href: 'https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v17/science-g9-term1-unit3.pdf',
       badge: 'متاح الآن'
     },
     {
@@ -220,7 +220,17 @@ window.IFHAMHA = {
       subject: 'علوم',
       level: 'ثالثة إعدادي',
       pages: 11,
-      href: 'https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v16/science-g9-term1-unit4.pdf',
+      href: 'https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v17/science-g9-term1-unit4.pdf',
+      badge: 'متاح الآن'
+    },
+    {
+      id: 'science-g9-term1-revision',
+      title: 'مراجعة نهائية وامتحانات شاملة',
+      desc: 'خلاصة الوحدات الأربع وجداول الفروق وامتحانين شاملين (60 درجة) بنماذج الإجابة — مراجعة نهائية على الترم الأول.',
+      subject: 'علوم',
+      level: 'ثالثة إعدادي',
+      pages: 13,
+      href: 'https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v19/science-g9-term1-revision.pdf',
       badge: 'متاح الآن'
     }
   ],
