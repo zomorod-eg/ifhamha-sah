@@ -193,8 +193,8 @@ window.IFHAMHA = {
       desc: 'النسبة والتناسب ومقياس الرسم والضرب التبادلي — مذاكرة مركزة وامتحان على الوحدة بالإجابات.',
       subject: 'رياضيات',
       level: 'أولى إعدادي',
-      pages: 20,
-      href: 'https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v28/math-g7-term1-unit1.pdf',
+      pages: 24,
+      href: 'https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v41/math-g7-term1-unit1.pdf',
       badge: 'متاح الآن'
     },
     {
@@ -204,7 +204,7 @@ window.IFHAMHA = {
       subject: 'رياضيات',
       level: 'أولى إعدادي',
       pages: 19,
-      href: 'https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v28/math-g7-term1-unit2.pdf',
+      href: 'https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v41/math-g7-term1-unit2.pdf',
       badge: 'متاح الآن'
     },
     {
@@ -223,8 +223,8 @@ window.IFHAMHA = {
       desc: 'الإحصاء — مذاكرة مركزة وامتحان على الوحدة بالإجابات.',
       subject: 'رياضيات',
       level: 'أولى إعدادي',
-      pages: 13,
-      href: 'https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v23/math-g7-term1-unit4.pdf',
+      pages: 14,
+      href: 'https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v41/math-g7-term1-unit4.pdf',
       badge: 'متاح الآن'
     },
     {
@@ -284,9 +284,9 @@ window.IFHAMHA = {
       desc: 'مراجعة نهائية على الترم الأول: جداول القوانين والفروق وامتحانين شاملين بنماذج الإجابة.',
       subject: 'رياضيات',
       level: 'أولى إعدادي',
-      pages: 11,
+      pages: 13,
       poster: 'assets/posters/math-g7-term1-revision.jpg',
-      href: 'https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v25/math-g7-term1-revision.pdf',
+      href: 'https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v41/math-g7-term1-revision.pdf',
       badge: 'متاح الآن'
     },
     {
@@ -305,8 +305,8 @@ window.IFHAMHA = {
       desc: 'القوى والأسس وقوة القوة والأس السالب والمعادلات الأسية — مذاكرة مركزة وامتحان الوحدة بالإجابات.',
       subject: 'رياضيات',
       level: 'ثالثة إعدادي',
-      pages: 10,
-      href: 'https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v17/math-g9-term1-unit1.pdf',
+      pages: 11,
+      href: 'https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v41/math-g9-term1-unit1.pdf',
       badge: 'متاح الآن'
     },
     {
@@ -375,8 +375,8 @@ window.IFHAMHA = {
       desc: 'الدالة التربيعية ورأس المنحنى والكسور الجبرية — مذاكرة مركزة وامتحان على الوحدة بالإجابات.',
       subject: 'رياضيات',
       level: 'ثالثة إعدادي',
-      pages: 20,
-      href: 'https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v17/math-g9-term1-unit2.pdf',
+      pages: 23,
+      href: 'https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v41/math-g9-term1-unit2.pdf',
       badge: 'متاح الآن'
     },
     {
@@ -385,8 +385,8 @@ window.IFHAMHA = {
       desc: 'الهندسة — مذاكرة مركزة وامتحان على الوحدة بالإجابات.',
       subject: 'رياضيات',
       level: 'ثالثة إعدادي',
-      pages: 17,
-      href: 'https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v20/math-g9-term1-unit3.pdf',
+      pages: 19,
+      href: 'https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v41/math-g9-term1-unit3.pdf',
       badge: 'متاح الآن'
     },
     {
@@ -395,8 +395,8 @@ window.IFHAMHA = {
       desc: 'الإحصاء — مذاكرة مركزة وامتحان على الوحدة بالإجابات.',
       subject: 'رياضيات',
       level: 'ثالثة إعدادي',
-      pages: 9,
-      href: 'https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v21/math-g9-term1-unit4.pdf',
+      pages: 10,
+      href: 'https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v41/math-g9-term1-unit4.pdf',
       badge: 'متاح الآن'
     },
     {
@@ -405,9 +405,9 @@ window.IFHAMHA = {
       desc: 'خلاصة وحدات الترم الأربع في الرياضيات مع امتحانات شاملة بنماذج الإجابة.',
       subject: 'رياضيات',
       level: 'ثالثة إعدادي',
-      pages: 11,
+      pages: 15,
       poster: 'assets/posters/math-g9-term1-revision.jpg',
-      href: 'https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v21/math-g9-term1-revision.pdf',
+      href: 'https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v41/math-g9-term1-revision.pdf',
       badge: 'متاح الآن'
     },
     {
@@ -416,8 +416,8 @@ window.IFHAMHA = {
       desc: 'امتحان شامل على منهج الترم كله — 60 درجة وساعة ونصف، 5 أسئلة ونموذج الإجابة في صفحة جديدة.',
       subject: 'رياضيات',
       level: 'ثالثة إعدادي',
-      pages: 3,
-      href: 'https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v30/math-g9-term1-exams-1.pdf',
+      pages: 5,
+      href: 'https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v41/math-g9-term1-exams-1.pdf',
       badge: 'متاح الآن'
     },
     {
@@ -426,8 +426,8 @@ window.IFHAMHA = {
       desc: 'الامتحان الشامل الثاني — 60 درجة وساعة ونصف على منهج الترم كله، بنموذج الإجابة.',
       subject: 'رياضيات',
       level: 'ثالثة إعدادي',
-      pages: 3,
-      href: 'https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v30/math-g9-term1-exams-2.pdf',
+      pages: 5,
+      href: 'https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v41/math-g9-term1-exams-2.pdf',
       badge: 'متاح الآن'
     },
     {
@@ -436,8 +436,8 @@ window.IFHAMHA = {
       desc: 'الامتحان الشامل الثالث — 60 درجة وساعة ونصف على منهج الترم كله، بنموذج الإجابة.',
       subject: 'رياضيات',
       level: 'ثالثة إعدادي',
-      pages: 3,
-      href: 'https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v30/math-g9-term1-exams-3.pdf',
+      pages: 5,
+      href: 'https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v41/math-g9-term1-exams-3.pdf',
       badge: 'متاح الآن'
     },
     {
@@ -739,8 +739,8 @@ window.IFHAMHA = {
       desc: 'قابلية القسمة والعوامل والمضاعفات — مذاكرة كاملة وامتحان على الوحدة بالإجابات.',
       subject: 'رياضيات',
       level: 'ستة ابتدائي',
-      pages: 11,
-      href: 'https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v39/math-p6-term1-unit1.pdf',
+      pages: 12,
+      href: 'https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v41/math-p6-term1-unit1.pdf',
       badge: 'متاح الآن'
     },
     {
@@ -779,8 +779,8 @@ window.IFHAMHA = {
       desc: 'الأعداد النسبية — مذاكرة كاملة وامتحان على الوحدة بالإجابات.',
       subject: 'رياضيات',
       level: 'ستة ابتدائي',
-      pages: 13,
-      href: 'https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v39/math-p6-term1-unit2.pdf',
+      pages: 16,
+      href: 'https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v41/math-p6-term1-unit2.pdf',
       badge: 'متاح الآن'
     },
     {
@@ -930,8 +930,8 @@ window.IFHAMHA = {
       desc: 'المعادلات والمتباينات — مذاكرة كاملة وامتحان على الوحدة بالإجابات.',
       subject: 'رياضيات',
       level: 'ستة ابتدائي',
-      pages: 10,
-      href: 'https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v39/math-p6-term1-unit4.pdf',
+      pages: 12,
+      href: 'https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v41/math-p6-term1-unit4.pdf',
       badge: 'متاح الآن'
     },
     {
@@ -950,8 +950,8 @@ window.IFHAMHA = {
       desc: 'المتغيرات التابعة والمستقلة — مذاكرة كاملة وامتحان على الوحدة بالإجابات.',
       subject: 'رياضيات',
       level: 'ستة ابتدائي',
-      pages: 11,
-      href: 'https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v39/math-p6-term1-unit5.pdf',
+      pages: 14,
+      href: 'https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v41/math-p6-term1-unit5.pdf',
       badge: 'متاح الآن'
     },
     {
@@ -1022,9 +1022,9 @@ window.IFHAMHA = {
       desc: 'مراجعة نهائية على الوحدات ١–٧ + امتحان شامل بنموذج إجابة.',
       subject: 'رياضيات',
       level: 'ستة ابتدائي',
-      pages: 11,
+      pages: 13,
       poster: 'assets/posters/math-p6-term1-revision.jpg',
-      href: 'https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v39/math-p6-term1-revision.pdf',
+      href: 'https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v41/math-p6-term1-revision.pdf',
       badge: 'متاح الآن'
     },
     {
