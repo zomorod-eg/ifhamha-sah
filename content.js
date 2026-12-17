@@ -84,13 +84,33 @@ window.IFHAMHA = {
       badge: 'متاح الآن'
     },
     {
+      id: 'science-g7-term1-revision',
+      title: 'مراجعة نهائية',
+      desc: 'مراجعة نهائية على الترم الأول — خلاصة الوحدات وجداول الفروق والمقارنات.',
+      subject: 'علوم',
+      level: 'أولى إعدادي',
+      pages: 8,
+      href: 'https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v28/science-g7-term1-revision.pdf',
+      badge: 'متاح الآن'
+    },
+    {
+      id: 'science-g7-term1-exams',
+      title: 'امتحانات شاملة',
+      desc: '3 امتحانات شاملة على منهج الترم كله — 60 درجة لكل امتحان بنماذج الإجابة.',
+      subject: 'علوم',
+      level: 'أولى إعدادي',
+      pages: 17,
+      href: 'https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v28/science-g7-term1-exams.pdf',
+      badge: 'متاح الآن'
+    },
+    {
       id: 'math-g7-term1-unit1',
       title: 'الوحدة ١: الأعداد والعمليات عليها — التناسب',
       desc: 'النسبة والتناسب ومقياس الرسم والضرب التبادلي — مذاكرة مركزة وامتحان على الوحدة بالإجابات.',
       subject: 'رياضيات',
       level: 'أولى إعدادي',
-      pages: 22,
-      href: 'https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v18/math-g7-term1-unit1.pdf',
+      pages: 20,
+      href: 'https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v28/math-g7-term1-unit1.pdf',
       badge: 'متاح الآن'
     },
     {
@@ -121,6 +141,16 @@ window.IFHAMHA = {
       level: 'أولى إعدادي',
       pages: 12,
       href: 'https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v27/social-g7-term1-unit1.pdf',
+      badge: 'متاح الآن'
+    },
+    {
+      id: 'social-g7-term1-unit2',
+      title: 'الوحدة ٢: الحضارة المصرية القديمة وعلاقتها بحضارات إفريقيا',
+      desc: 'الحضارة المصرية القديمة وعلاقتها بحضارات إفريقيا — ٣ دروس وامتحان ٥٠ درجة بالإجابات.',
+      subject: 'دراسات',
+      level: 'أولى إعدادي',
+      pages: 15,
+      href: 'https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v28/social-g7-term1-unit2.pdf',
       badge: 'متاح الآن'
     },
     {
@@ -281,6 +311,26 @@ window.IFHAMHA = {
       level: 'تانية إعدادي',
       pages: 14,
       href: 'https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v26/math-g8-term1-unit3.pdf',
+      badge: 'متاح الآن'
+    },
+    {
+      id: 'math-g8-term1-unit4',
+      title: 'الوحدة ٤: الإحصاء',
+      desc: 'الإحصاء — مذاكرة مركزة وامتحان على الوحدة بالإجابات.',
+      subject: 'رياضيات',
+      level: 'تانية إعدادي',
+      pages: 18,
+      href: 'https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v28/math-g8-term1-unit4.pdf',
+      badge: 'متاح الآن'
+    },
+    {
+      id: 'social-g8-term1-unit1',
+      title: 'الوحدة ١: الملاحم الطبيعية لقارتي آسيا وأوروبا',
+      desc: 'الملاحم الطبيعية لقارتي آسيا وأوروبا — مذاكرة مركزة وامتحان على الوحدة بالإجابات.',
+      subject: 'دراسات',
+      level: 'تانية إعدادي',
+      pages: 16,
+      href: 'https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v28/social-g8-term1-unit1.pdf',
       badge: 'متاح الآن'
     },
     {
