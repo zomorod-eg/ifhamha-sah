@@ -424,6 +424,16 @@ window.IFHAMHA = {
       badge: 'متاح الآن'
     },
     {
+      id: 'social-g9-term1-exams-3',
+      title: 'امتحان شامل ٣',
+      desc: 'امتحان شامل على الترم كله — 60 درجة، 3 صفحات امتحان و3 صفحات نموذج إجابة.',
+      subject: 'دراسات',
+      level: 'ثالثة إعدادي',
+      pages: 6,
+      href: 'https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v32/social-g9-term1-exams-3.pdf',
+      badge: 'متاح الآن'
+    },
+    {
       id: 'math-g8-term1-unit2',
       title: 'الوحدة ٢: الجبر والتحليل',
       desc: 'الجبر والتحليل — مذاكرة مركزة وامتحان على الوحدة بالإجابات.',
