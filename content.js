@@ -120,7 +120,7 @@ window.IFHAMHA = {
       subject: 'رياضيات',
       level: 'أولى إعدادي',
       pages: 19,
-      href: 'https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v18/math-g7-term1-unit2.pdf',
+      href: 'https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v28/math-g7-term1-unit2.pdf',
       badge: 'متاح الآن'
     },
     {
