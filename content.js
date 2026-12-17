@@ -514,6 +514,16 @@ window.IFHAMHA = {
       badge: 'متاح الآن'
     },
     {
+      id: 'arabic-g9-term1-unit3',
+      title: 'الوحدة ٣: أنا والمستقبل',
+      desc: 'مذاكرة كاملة من كتاب الوزارة — قواعد ونصوص وقراءة، وامتحان على الوحدة بالإجابات.',
+      subject: 'عربي',
+      level: 'ثالثة إعدادي',
+      pages: 16,
+      href: 'https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v34/arabic-g9-term1-unit3.pdf',
+      badge: 'متاح الآن'
+    },
+    {
       id: 'arabic-g8-term1-unit1',
       title: 'الوحدة ١: انتمائي قوّتي',
       desc: 'مذاكرة كاملة من كتاب الوزارة — قواعد ونصوص وقراءة، وامتحان على الوحدة بالإجابات.',
