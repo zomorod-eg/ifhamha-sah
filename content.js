@@ -114,6 +114,16 @@ window.IFHAMHA = {
       badge: 'متاح الآن'
     },
     {
+      id: 'math-g7-term1-revision',
+      title: 'مراجعة نهائية',
+      desc: 'مراجعة نهائية على الترم الأول: جداول القوانين والفروق وامتحانين شاملين بنماذج الإجابة.',
+      subject: 'رياضيات',
+      level: 'أولى إعدادي',
+      pages: 11,
+      href: 'https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v25/math-g7-term1-revision.pdf',
+      badge: 'متاح الآن'
+    },
+    {
       id: 'math-g9-term1-unit1',
       title: 'الوحدة ١: القوى والمعادلات الأسية',
       desc: 'القوى والأسس وقوة القوة والأس السالب والمعادلات الأسية — مذاكرة مركزة وامتحان الوحدة بالإجابات.',
