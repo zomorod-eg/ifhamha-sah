@@ -795,6 +795,16 @@ window.IFHAMHA = {
       badge: 'متاح الآن'
     },
     {
+      id: 'science-p6-term1-unit5',
+      title: 'الفصل ٥: البناء الضوئي',
+      desc: 'البناء الضوئي — مذاكرة كاملة وامتحان على الفصل بالإجابات.',
+      subject: 'علوم',
+      level: 'ستة ابتدائي',
+      pages: 9,
+      href: 'https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v39/science-p6-term1-unit5.pdf',
+      badge: 'متاح الآن'
+    },
+    {
       id: 'arabic-g8-term1-unit1',
       title: 'الوحدة ١: انتمائي قوّتي',
       desc: 'مذاكرة كاملة من كتاب الوزارة — قواعد ونصوص وقراءة، وامتحان على الوحدة بالإجابات.',
