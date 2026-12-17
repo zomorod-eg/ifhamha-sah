@@ -234,6 +234,16 @@ window.IFHAMHA = {
       badge: 'متاح الآن'
     },
     {
+      id: 'social-g9-term1-unit2',
+      title: 'الوحدة ٢: محمد علي وخلفاؤه',
+      desc: 'محمد علي وخلفاؤه — مذاكرة مركزة وامتحان على الوحدة بالإجابات.',
+      subject: 'دراسات',
+      level: 'ثالثة إعدادي',
+      pages: 16,
+      href: 'https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v24/social-g9-term1-unit2.pdf',
+      badge: 'متاح الآن'
+    },
+    {
       id: 'math-g8-term1-unit2',
       title: 'الوحدة ٢: الجبر — التحليل',
       desc: 'التحليل بإخراج العامل المشترك الأكبر وتحليل المقدار الثلاثي — مذاكرة مركزة وامتحان على الوحدة بالإجابات.',
