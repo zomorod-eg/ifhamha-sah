@@ -414,6 +414,16 @@ window.IFHAMHA = {
       badge: 'متاح الآن'
     },
     {
+      id: 'social-g9-term1-exams-2',
+      title: 'امتحان شامل ٢',
+      desc: 'امتحان شامل على الترم كله — 60 درجة، 3 صفحات امتحان و3 صفحات نموذج إجابة.',
+      subject: 'دراسات',
+      level: 'ثالثة إعدادي',
+      pages: 6,
+      href: 'https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v32/social-g9-term1-exams-2.pdf',
+      badge: 'متاح الآن'
+    },
+    {
       id: 'math-g8-term1-unit2',
       title: 'الوحدة ٢: الجبر والتحليل',
       desc: 'الجبر والتحليل — مذاكرة مركزة وامتحان على الوحدة بالإجابات.',
@@ -521,6 +531,26 @@ window.IFHAMHA = {
       level: 'تانية إعدادي',
       pages: 3,
       href: 'https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v32/social-g8-term1-exams-1.pdf',
+      badge: 'متاح الآن'
+    },
+    {
+      id: 'social-g8-term1-exams-2',
+      title: 'امتحان شامل ٢',
+      desc: 'الامتحان الشامل الثاني على الوحدات الأربع — 60 درجة وساعة ونصف، بنموذج الإجابة.',
+      subject: 'دراسات',
+      level: 'تانية إعدادي',
+      pages: 3,
+      href: 'https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v32/social-g8-term1-exams-2.pdf',
+      badge: 'متاح الآن'
+    },
+    {
+      id: 'social-g8-term1-exams-3',
+      title: 'امتحان شامل ٣',
+      desc: 'الامتحان الشامل الثالث على الوحدات الأربع — 60 درجة وساعة ونصف، بنموذج الإجابة.',
+      subject: 'دراسات',
+      level: 'تانية إعدادي',
+      pages: 3,
+      href: 'https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v32/social-g8-term1-exams-3.pdf',
       badge: 'متاح الآن'
     },
     {
