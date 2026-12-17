@@ -494,6 +494,16 @@ window.IFHAMHA = {
       badge: 'متاح الآن'
     },
     {
+      id: 'arabic-g9-term1-unit1',
+      title: 'الوحدة ١: قيم تحمي شبابنا',
+      desc: 'اسم الفاعل واسم المفعول والألف اللينة والنصوص — مذاكرة كاملة وامتحان على الوحدة بالإجابات.',
+      subject: 'عربي',
+      level: 'ثالثة إعدادي',
+      pages: 16,
+      href: 'https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v34/arabic-g9-term1-unit1.pdf',
+      badge: 'متاح الآن'
+    },
+    {
       id: 'english-g9-term1-revision',
       title: 'المراجعة النهائية على الوحدات ١–٤ (Final Revision)',
       desc: 'القواعد الأربعة في صفحة، بنك كلمات الوحدات الأربع، وامتحان كامل بنموذج الإجابة.',
