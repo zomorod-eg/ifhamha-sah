@@ -184,6 +184,26 @@ window.IFHAMHA = {
       badge: 'متاح الآن'
     },
     {
+      id: 'math-g9-term1-unit3',
+      title: 'الوحدة ٣: الهندسة',
+      desc: 'الهندسة — مذاكرة مركزة وامتحان على الوحدة بالإجابات.',
+      subject: 'رياضيات',
+      level: 'ثالثة إعدادي',
+      pages: 17,
+      href: 'https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v20/math-g9-term1-unit3.pdf',
+      badge: 'متاح الآن'
+    },
+    {
+      id: 'social-g9-term1-unit1',
+      title: 'الوحدة ١: قارات العالم الجديد والكشوف الجغرافية',
+      desc: 'قارات العالم الجديد والكشوف الجغرافية — مذاكرة مركزة وامتحان على الوحدة بالإجابات.',
+      subject: 'دراسات',
+      level: 'ثالثة إعدادي',
+      pages: 15,
+      href: 'https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v20/social-g9-term1-unit1.pdf',
+      badge: 'متاح الآن'
+    },
+    {
       id: 'math-g8-term1-unit2',
       title: 'الوحدة ٢: الجبر — التحليل',
       desc: 'التحليل بإخراج العامل المشترك الأكبر وتحليل المقدار الثلاثي — مذاكرة مركزة وامتحان على الوحدة بالإجابات.',
