@@ -184,6 +184,16 @@ window.IFHAMHA = {
       badge: 'متاح الآن'
     },
     {
+      id: 'social-g7-term1-revision',
+      title: 'مراجعة نهائية + امتحان شامل',
+      desc: 'مراجعة الترم الأول كله في الدراسات: أهم التعريفات وتواريخ لازم تحفظها وجداول الوحدات الأربع، وبعدها امتحان شامل ٦٠ درجة بنموذج الإجابة.',
+      subject: 'دراسات',
+      level: 'أولى إعدادي',
+      pages: 11,
+      href: 'https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v30/social-g7-term1-revision.pdf',
+      badge: 'متاح الآن'
+    },
+    {
       id: 'math-g7-term1-revision',
       title: 'مراجعة نهائية',
       desc: 'مراجعة نهائية على الترم الأول: جداول القوانين والفروق وامتحانين شاملين بنماذج الإجابة.',
@@ -314,6 +324,36 @@ window.IFHAMHA = {
       badge: 'متاح الآن'
     },
     {
+      id: 'math-g9-term1-exams-1',
+      title: 'امتحان شامل ١',
+      desc: 'امتحان شامل على منهج الترم كله — 60 درجة وساعة ونصف، 5 أسئلة ونموذج الإجابة في صفحة جديدة.',
+      subject: 'رياضيات',
+      level: 'ثالثة إعدادي',
+      pages: 3,
+      href: 'https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v30/math-g9-term1-exams-1.pdf',
+      badge: 'متاح الآن'
+    },
+    {
+      id: 'math-g9-term1-exams-2',
+      title: 'امتحان شامل ٢',
+      desc: 'الامتحان الشامل الثاني — 60 درجة وساعة ونصف على منهج الترم كله، بنموذج الإجابة.',
+      subject: 'رياضيات',
+      level: 'ثالثة إعدادي',
+      pages: 3,
+      href: 'https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v30/math-g9-term1-exams-2.pdf',
+      badge: 'متاح الآن'
+    },
+    {
+      id: 'math-g9-term1-exams-3',
+      title: 'امتحان شامل ٣',
+      desc: 'الامتحان الشامل الثالث — 60 درجة وساعة ونصف على منهج الترم كله، بنموذج الإجابة.',
+      subject: 'رياضيات',
+      level: 'ثالثة إعدادي',
+      pages: 3,
+      href: 'https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v30/math-g9-term1-exams-3.pdf',
+      badge: 'متاح الآن'
+    },
+    {
       id: 'social-g9-term1-unit1',
       title: 'الوحدة ١: قارات العالم الجديد والكشوف الجغرافية',
       desc: 'قارات العالم الجديد والكشوف الجغرافية — مذاكرة مركزة وامتحان على الوحدة بالإجابات.',
@@ -341,6 +381,16 @@ window.IFHAMHA = {
       level: 'ثالثة إعدادي',
       pages: 15,
       href: 'https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v29/social-g9-term1-unit3.pdf',
+      badge: 'متاح الآن'
+    },
+    {
+      id: 'social-g9-term1-unit4',
+      title: 'الوحدة ٤: الحركة الوطنية في مواجهة الاحتلال البريطاني',
+      desc: 'الثورة العرابية وكفاح الحركة الوطنية (مصطفى كامل ومحمد فريد) ودنشواي — مذاكرة مركزة وامتحان ٦٠ درجة بنموذج الإجابة.',
+      subject: 'دراسات',
+      level: 'ثالثة إعدادي',
+      pages: 16,
+      href: 'https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v30/social-g9-term1-unit4.pdf',
       badge: 'متاح الآن'
     },
     {
