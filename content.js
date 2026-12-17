@@ -129,8 +129,28 @@ window.IFHAMHA = {
       desc: 'حالات المادة والطاقة وتحولاتها — مذاكرة مركزة وامتحان على الوحدة بالإجابات.',
       subject: 'علوم',
       level: 'تانية إعدادي',
-      pages: 20,
-      href: 'https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v8/science-g8-term1-unit1.pdf',
+      pages: 19,
+      href: 'https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v9/science-g8-term1-unit1.pdf',
+      badge: 'متاح الآن'
+    },
+    {
+      id: 'science-g8-term1-unit2',
+      title: 'الوحدة ٢: المادة والتفاعلات الكيميائية',
+      desc: 'التفاعلات الكيميائية وأنواعها — مذاكرة مركزة وامتحان على الوحدة بالإجابات.',
+      subject: 'علوم',
+      level: 'تانية إعدادي',
+      pages: 16,
+      href: 'https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v9/science-g8-term1-unit2.pdf',
+      badge: 'متاح الآن'
+    },
+    {
+      id: 'science-g9-term1-unit2',
+      title: 'الوحدة ٢: الكهربية والمغناطيسية',
+      desc: 'التيار الكهربي والمغناطيسية وتطبيقاتها — مذاكرة مركزة وامتحان على الوحدة بالإجابات.',
+      subject: 'علوم',
+      level: 'ثالثة إعدادي',
+      pages: 22,
+      href: 'https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v9/science-g9-term1-unit2.pdf',
       badge: 'متاح الآن'
     }
   ],
