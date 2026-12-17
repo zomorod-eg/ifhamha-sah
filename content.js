@@ -40,7 +40,7 @@ window.IFHAMHA = {
       subject: 'علوم',
       level: 'ثالثة إعدادي',
       pages: 20,
-      href: 'https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v2/science-100-mcq-g9-term1.pdf',
+      href: 'https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v12/science-100-mcq-g9-term1.pdf',
       badge: 'متاح الآن'
     },
     {
@@ -110,7 +110,7 @@ window.IFHAMHA = {
       subject: 'رياضيات',
       level: 'ثالثة إعدادي',
       pages: 12,
-      href: 'https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v5/math-g9-term1-unit1.pdf',
+      href: 'https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v12/math-g9-term1-unit1.pdf',
       badge: 'متاح الآن'
     },
     {
@@ -120,7 +120,7 @@ window.IFHAMHA = {
       subject: 'علوم',
       level: 'ثالثة إعدادي',
       pages: 20,
-      href: 'https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v10/science-g9-term1-unit1.pdf',
+      href: 'https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v12/science-g9-term1-unit1.pdf',
       badge: 'متاح الآن'
     },
     {
@@ -150,7 +150,7 @@ window.IFHAMHA = {
       subject: 'علوم',
       level: 'ثالثة إعدادي',
       pages: 18,
-      href: 'https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v10/science-g9-term1-unit2.pdf',
+      href: 'https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v12/science-g9-term1-unit2.pdf',
       badge: 'متاح الآن'
     },
     {
@@ -180,7 +180,7 @@ window.IFHAMHA = {
       subject: 'رياضيات',
       level: 'ثالثة إعدادي',
       pages: 24,
-      href: 'https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v11/math-g9-term1-unit2.pdf',
+      href: 'https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v12/math-g9-term1-unit2.pdf',
       badge: 'متاح الآن'
     },
     {
