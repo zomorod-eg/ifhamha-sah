@@ -119,8 +119,8 @@ window.IFHAMHA = {
       desc: 'أنواع التفاعلات الكيميائية وآثارها البيئية — مذاكرة مركزة وامتحان على الوحدة بالإجابات.',
       subject: 'علوم',
       level: 'ثالثة إعدادي',
-      pages: 27,
-      href: 'https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v6/science-g9-term1-unit1.pdf',
+      pages: 20,
+      href: 'https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v10/science-g9-term1-unit1.pdf',
       badge: 'متاح الآن'
     },
     {
@@ -129,8 +129,8 @@ window.IFHAMHA = {
       desc: 'حالات المادة والطاقة وتحولاتها — مذاكرة مركزة وامتحان على الوحدة بالإجابات.',
       subject: 'علوم',
       level: 'تانية إعدادي',
-      pages: 19,
-      href: 'https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v9/science-g8-term1-unit1.pdf',
+      pages: 16,
+      href: 'https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v10/science-g8-term1-unit1.pdf',
       badge: 'متاح الآن'
     },
     {
@@ -139,8 +139,8 @@ window.IFHAMHA = {
       desc: 'التفاعلات الكيميائية وأنواعها — مذاكرة مركزة وامتحان على الوحدة بالإجابات.',
       subject: 'علوم',
       level: 'تانية إعدادي',
-      pages: 16,
-      href: 'https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v9/science-g8-term1-unit2.pdf',
+      pages: 14,
+      href: 'https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v10/science-g8-term1-unit2.pdf',
       badge: 'متاح الآن'
     },
     {
@@ -149,8 +149,28 @@ window.IFHAMHA = {
       desc: 'التيار الكهربي والمغناطيسية وتطبيقاتها — مذاكرة مركزة وامتحان على الوحدة بالإجابات.',
       subject: 'علوم',
       level: 'ثالثة إعدادي',
-      pages: 22,
-      href: 'https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v9/science-g9-term1-unit2.pdf',
+      pages: 18,
+      href: 'https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v10/science-g9-term1-unit2.pdf',
+      badge: 'متاح الآن'
+    },
+    {
+      id: 'science-g8-term1-unit3',
+      title: 'الوحدة ٣: تدفق الطاقة في البناء الضوئي والتنفس الخلوي',
+      desc: 'البناء الضوئي والتنفس الخلوي وتدفق الطاقة — مذاكرة مركزة وامتحان على الوحدة بالإجابات.',
+      subject: 'علوم',
+      level: 'تانية إعدادي',
+      pages: 13,
+      href: 'https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v10/science-g8-term1-unit3.pdf',
+      badge: 'متاح الآن'
+    },
+    {
+      id: 'math-g8-term1-unit1',
+      title: 'الوحدة ١: الأعداد الحقيقية',
+      desc: 'الأعداد الحقيقية والعمليات عليها — مذاكرة مركزة وامتحان على الوحدة بالإجابات.',
+      subject: 'رياضيات',
+      level: 'تانية إعدادي',
+      pages: 17,
+      href: 'https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v10/math-g8-term1-unit1.pdf',
       badge: 'متاح الآن'
     }
   ],
