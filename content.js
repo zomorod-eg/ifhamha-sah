@@ -122,6 +122,16 @@ window.IFHAMHA = {
       pages: 27,
       href: 'https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v6/science-g9-term1-unit1.pdf',
       badge: 'متاح الآن'
+    },
+    {
+      id: 'science-g8-term1-unit1',
+      title: 'الوحدة ١: المادة والطاقة',
+      desc: 'حالات المادة والطاقة وتحولاتها — مذاكرة مركزة وامتحان على الوحدة بالإجابات.',
+      subject: 'علوم',
+      level: 'تانية إعدادي',
+      pages: 20,
+      href: 'https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v8/science-g8-term1-unit1.pdf',
+      badge: 'متاح الآن'
     }
   ],
 
