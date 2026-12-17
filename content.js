@@ -334,6 +334,16 @@ window.IFHAMHA = {
       badge: 'متاح الآن'
     },
     {
+      id: 'social-g9-term1-unit3',
+      title: 'الوحدة ٣: النظم البيئية في قارات العالم الجديد',
+      desc: 'النظم البيئية في قارات العالم الجديد — مذاكرة مركزة وامتحان على الوحدة بالإجابات.',
+      subject: 'دراسات',
+      level: 'ثالثة إعدادي',
+      pages: 15,
+      href: 'https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v29/social-g9-term1-unit3.pdf',
+      badge: 'متاح الآن'
+    },
+    {
       id: 'math-g8-term1-unit2',
       title: 'الوحدة ٢: الجبر والتحليل',
       desc: 'الجبر والتحليل — مذاكرة مركزة وامتحان على الوحدة بالإجابات.',
@@ -411,6 +421,16 @@ window.IFHAMHA = {
       level: 'تانية إعدادي',
       pages: 16,
       href: 'https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v29/social-g8-term1-unit3.pdf',
+      badge: 'متاح الآن'
+    },
+    {
+      id: 'social-g8-term1-unit4',
+      title: 'الوحدة ٤: الحضارات القديمة في قارة أوروبا — اليونان وروما',
+      desc: 'الحضارات القديمة في قارة أوروبا (اليونان وروما) — مذاكرة مركزة وامتحان ٥٠ درجة بنموذج الإجابة.',
+      subject: 'دراسات',
+      level: 'تانية إعدادي',
+      pages: 21,
+      href: 'https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v29/social-g8-term1-unit4.pdf',
       badge: 'متاح الآن'
     },
     {
