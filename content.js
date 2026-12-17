@@ -504,6 +504,16 @@ window.IFHAMHA = {
       badge: 'متاح الآن'
     },
     {
+      id: 'social-g8-term1-exams-1',
+      title: 'امتحان شامل ١',
+      desc: 'امتحان شامل على الوحدات الأربع — 60 درجة وساعة ونصف، بنموذج الإجابة في صفحة جديدة.',
+      subject: 'دراسات',
+      level: 'تانية إعدادي',
+      pages: 3,
+      href: 'https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v32/social-g8-term1-exams-1.pdf',
+      badge: 'متاح الآن'
+    },
+    {
       id: 'science-g8-term1-unit4',
       title: 'الوحدة ٤: العمليات الجيولوجية',
       desc: 'تغير سطح الأرض والعمليات الجيولوجية — مذاكرة مركزة وامتحان على الوحدة بالإجابات.',
