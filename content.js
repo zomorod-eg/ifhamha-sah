@@ -965,6 +965,16 @@ window.IFHAMHA = {
       badge: 'متاح الآن'
     },
     {
+      id: 'arabic-p6-term1-revision',
+      title: 'مراجعة نهائية',
+      desc: 'ملخصات ٩ نصوص و٣ قصائد والقصة والمسرحية والقواعد المجمّعة + امتحان شامل ٣٥ سؤال بالإجابات.',
+      subject: 'عربي',
+      level: 'ستة ابتدائي',
+      pages: 9,
+      href: 'https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v39/arabic-p6-term1-revision.pdf',
+      badge: 'متاح الآن'
+    },
+    {
       id: 'arabic-g8-term1-unit1',
       title: 'الوحدة ١: انتمائي قوّتي',
       desc: 'مذاكرة كاملة من كتاب الوزارة — قواعد ونصوص وقراءة، وامتحان على الوحدة بالإجابات.',
