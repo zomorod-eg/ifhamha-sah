@@ -534,6 +534,46 @@ window.IFHAMHA = {
       badge: 'متاح الآن'
     },
     {
+      id: 'arabic-g7-term1-unit1',
+      title: 'الوحدة ١: أنا مصري',
+      desc: 'مذاكرة كاملة من كتاب الوزارة — قواعد ونصوص وقراءة، وامتحان على الوحدة بالإجابات.',
+      subject: 'عربي',
+      level: 'أولى إعدادي',
+      pages: 13,
+      href: 'https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v36/arabic-g7-term1-unit1.pdf',
+      badge: 'متاح الآن'
+    },
+    {
+      id: 'arabic-g7-term1-unit2',
+      title: 'الوحدة ٢: أصنع مستقبلي',
+      desc: 'مذاكرة كاملة من كتاب الوزارة — قواعد ونصوص وقراءة، وامتحان على الوحدة بالإجابات.',
+      subject: 'عربي',
+      level: 'أولى إعدادي',
+      pages: 12,
+      href: 'https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v36/arabic-g7-term1-unit2.pdf',
+      badge: 'متاح الآن'
+    },
+    {
+      id: 'arabic-g7-term1-unit3',
+      title: 'الوحدة ٣: مواقف إنسانية',
+      desc: 'مذاكرة كاملة من كتاب الوزارة — قواعد ونصوص وقراءة، وامتحان على الوحدة بالإجابات.',
+      subject: 'عربي',
+      level: 'أولى إعدادي',
+      pages: 11,
+      href: 'https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v36/arabic-g7-term1-unit3.pdf',
+      badge: 'متاح الآن'
+    },
+    {
+      id: 'arabic-g7-term1-revision',
+      title: 'مراجعة الترم الأول',
+      desc: 'مذاكرة كاملة من كتاب الوزارة — قواعد ونصوص وقراءة، وامتحان على الوحدة بالإجابات.',
+      subject: 'عربي',
+      level: 'أولى إعدادي',
+      pages: 10,
+      href: 'https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v36/arabic-g7-term1-revision.pdf',
+      badge: 'متاح الآن'
+    },
+    {
       id: 'arabic-g8-term1-unit1',
       title: 'الوحدة ١: انتمائي قوّتي',
       desc: 'مذاكرة كاملة من كتاب الوزارة — قواعد ونصوص وقراءة، وامتحان على الوحدة بالإجابات.',
