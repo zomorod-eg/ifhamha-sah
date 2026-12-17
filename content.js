@@ -850,7 +850,7 @@ window.IFHAMHA = {
       desc: 'أنا مسؤول — مذاكرة كاملة وامتحان على الوحدة بالإجابات.',
       subject: 'عربي',
       level: 'ستة ابتدائي',
-      pages: 14,
+      pages: 12,
       href: 'https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v39/arabic-p6-term1-unit2.pdf',
       badge: 'متاح الآن'
     },
@@ -882,6 +882,16 @@ window.IFHAMHA = {
       level: 'ستة ابتدائي',
       pages: 14,
       href: 'https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v39/math-p6-term1-unit3.pdf',
+      badge: 'متاح الآن'
+    },
+    {
+      id: 'arabic-p6-term1-unit3',
+      title: 'الوحدة الثالثة: العلم والخيال والمستقبل',
+      desc: 'العلم والخيال والمستقبل — مذاكرة كاملة وامتحان على الوحدة بالإجابات.',
+      subject: 'عربي',
+      level: 'ستة ابتدائي',
+      pages: 14,
+      href: 'https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v39/arabic-p6-term1-unit3.pdf',
       badge: 'متاح الآن'
     },
     {
