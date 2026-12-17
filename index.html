@@ -159,6 +159,11 @@
   .meta-item{font-size:12px;color:#9fb4cd;display:inline-flex;align-items:center;gap:4px;white-space:nowrap}
   .meta-item::before{content:"";width:3px;height:3px;border-radius:50%;background:#5d7794;display:inline-block}
   .card .btn{margin-top:auto;width:100%}
+  .card-poster{
+    width:144px;flex:0 0 auto;align-self:center;border-radius:14px;overflow:hidden;line-height:0;
+    border:1px solid var(--line);background:#0b1424;box-shadow:0 10px 24px rgba(3,10,22,.45);
+  }
+  .card-poster img{width:100%;height:auto;aspect-ratio:3/4;object-fit:cover;display:block}
 
   /* ---------- video card ---------- */
   .video-card{padding:12px}
@@ -333,7 +338,7 @@
   </div>
 </div>
 
-<script src="content.js?v=97"></script>
+<script src="content.js?v=98"></script>
 <script>
 (function () {
   var DATA = window.IFHAMHA || { files: [], videos: [] };
@@ -376,6 +381,17 @@
   /* ---------------- الملفات ---------------- */
   function fileCard(item) {
     var card = el('article', 'card file-card');
+    if (item.poster) {
+      var pw = el('div', 'card-poster');
+      var pi = document.createElement('img');
+      pi.src = item.poster;
+      pi.alt = '';
+      pi.loading = 'lazy';
+      pi.width = 132;
+      pi.height = 176;
+      pw.appendChild(pi);
+      card.appendChild(pw);
+    }
     var head = el('div', 'card-top');
     head.appendChild(el('span', 'icon', ICON_PDF));
     var box = el('div');

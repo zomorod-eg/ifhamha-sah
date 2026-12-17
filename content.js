@@ -151,6 +151,7 @@ window.IFHAMHA = {
       subject: 'علوم',
       level: 'أولى إعدادي',
       pages: 8,
+      poster: 'assets/posters/science-g7-term1-revision.jpg',
       href: 'https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v28/science-g7-term1-revision.pdf',
       badge: 'متاح الآن'
     },
@@ -251,6 +252,7 @@ window.IFHAMHA = {
       subject: 'دراسات',
       level: 'أولى إعدادي',
       pages: 11,
+      poster: 'assets/posters/social-g7-term1-revision.jpg',
       href: 'https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v30/social-g7-term1-revision.pdf',
       badge: 'متاح الآن'
     },
@@ -261,6 +263,7 @@ window.IFHAMHA = {
       subject: 'رياضيات',
       level: 'أولى إعدادي',
       pages: 11,
+      poster: 'assets/posters/math-g7-term1-revision.jpg',
       href: 'https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v25/math-g7-term1-revision.pdf',
       badge: 'متاح الآن'
     },
@@ -381,6 +384,7 @@ window.IFHAMHA = {
       subject: 'رياضيات',
       level: 'ثالثة إعدادي',
       pages: 11,
+      poster: 'assets/posters/math-g9-term1-revision.jpg',
       href: 'https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v21/math-g9-term1-revision.pdf',
       badge: 'متاح الآن'
     },
@@ -461,6 +465,7 @@ window.IFHAMHA = {
       subject: 'دراسات',
       level: 'ثالثة إعدادي',
       pages: 16,
+      poster: 'assets/posters/social-g9-term1-revision.jpg',
       href: 'https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v31/social-g9-term1-revision.pdf',
       badge: 'متاح الآن'
     },
@@ -591,6 +596,7 @@ window.IFHAMHA = {
       subject: 'عربي',
       level: 'ثالثة إعدادي',
       pages: 13,
+      poster: 'assets/posters/arabic-g9-term1-revision.jpg',
       href: 'https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v34/arabic-g9-term1-revision.pdf',
       badge: 'متاح الآن'
     },
@@ -631,6 +637,7 @@ window.IFHAMHA = {
       subject: 'عربي',
       level: 'أولى إعدادي',
       pages: 10,
+      poster: 'assets/posters/arabic-g7-term1-revision.jpg',
       href: 'https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v36/arabic-g7-term1-revision.pdf',
       badge: 'متاح الآن'
     },
@@ -871,6 +878,7 @@ window.IFHAMHA = {
       subject: 'دراسات',
       level: 'ستة ابتدائي',
       pages: 12,
+      poster: 'assets/posters/social-p6-term1-revision.jpg',
       href: 'https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v39/social-p6-term1-revision.pdf',
       badge: 'متاح الآن'
     },
@@ -951,6 +959,7 @@ window.IFHAMHA = {
       subject: 'علوم',
       level: 'ستة ابتدائي',
       pages: 15,
+      poster: 'assets/posters/science-p6-term1-revision.jpg',
       href: 'https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v39/science-p6-term1-revision.pdf',
       badge: 'متاح الآن'
     },
@@ -971,6 +980,7 @@ window.IFHAMHA = {
       subject: 'عربي',
       level: 'ستة ابتدائي',
       pages: 9,
+      poster: 'assets/posters/arabic-p6-term1-revision.jpg',
       href: 'https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v39/arabic-p6-term1-revision.pdf',
       badge: 'متاح الآن'
     },
@@ -991,6 +1001,7 @@ window.IFHAMHA = {
       subject: 'رياضيات',
       level: 'ستة ابتدائي',
       pages: 11,
+      poster: 'assets/posters/math-p6-term1-revision.jpg',
       href: 'https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v39/math-p6-term1-revision.pdf',
       badge: 'متاح الآن'
     },
@@ -1041,6 +1052,7 @@ window.IFHAMHA = {
       subject: 'إنجليزي',
       level: 'ستة ابتدائي',
       pages: 15,
+      poster: 'assets/posters/english-p6-term1-revision.jpg',
       href: 'https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v39/english-p6-term1-revision.pdf',
       badge: 'متاح الآن'
     },
@@ -1081,6 +1093,7 @@ window.IFHAMHA = {
       subject: 'عربي',
       level: 'تانية إعدادي',
       pages: 11,
+      poster: 'assets/posters/arabic-g8-term1-revision.jpg',
       href: 'https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v35/arabic-g8-term1-revision.pdf',
       badge: 'متاح الآن'
     },
@@ -1091,6 +1104,7 @@ window.IFHAMHA = {
       subject: 'إنجليزي',
       level: 'ثالثة إعدادي',
       pages: 15,
+      poster: 'assets/posters/english-g9-term1-revision.jpg',
       href: 'https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v33/english-g9-term1-revision.pdf',
       badge: 'متاح الآن'
     },
@@ -1131,6 +1145,7 @@ window.IFHAMHA = {
       subject: 'رياضيات',
       level: 'تانية إعدادي',
       pages: 8,
+      poster: 'assets/posters/math-g8-term1-revision.jpg',
       href: 'https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v29/math-g8-term1-revision.pdf',
       badge: 'متاح الآن'
     },
@@ -1191,6 +1206,7 @@ window.IFHAMHA = {
       subject: 'دراسات',
       level: 'تانية إعدادي',
       pages: 13,
+      poster: 'assets/posters/social-g8-term1-revision.jpg',
       href: 'https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v30/social-g8-term1-revision.pdf',
       badge: 'متاح الآن'
     },
@@ -1241,6 +1257,7 @@ window.IFHAMHA = {
       subject: 'علوم',
       level: 'تانية إعدادي',
       pages: 10,
+      poster: 'assets/posters/science-g8-term1-revision.jpg',
       href: 'https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v22/science-g8-term1-revision.pdf',
       badge: 'متاح الآن'
     },
@@ -1281,6 +1298,7 @@ window.IFHAMHA = {
       subject: 'علوم',
       level: 'ثالثة إعدادي',
       pages: 13,
+      poster: 'assets/posters/science-g9-term1-revision.jpg',
       href: 'https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v19/science-g9-term1-revision.pdf',
       badge: 'متاح الآن'
     },
