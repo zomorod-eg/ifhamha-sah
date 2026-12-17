@@ -194,6 +194,16 @@ window.IFHAMHA = {
       badge: 'متاح الآن'
     },
     {
+      id: 'math-g7-term1-exams',
+      title: 'امتحانات شاملة',
+      desc: '3 امتحانات شاملة على الوحدات الأربعة — 60 درجة لكل امتحان ونموذج الإجابة في صفحة جديدة.',
+      subject: 'رياضيات',
+      level: 'أولى إعدادي',
+      pages: 21,
+      href: 'https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v29/math-g7-term1-exams.pdf',
+      badge: 'متاح الآن'
+    },
+    {
       id: 'math-g9-term1-unit1',
       title: 'الوحدة ١: القوى والمعادلات الأسية',
       desc: 'القوى والأسس وقوة القوة والأس السالب والمعادلات الأسية — مذاكرة مركزة وامتحان الوحدة بالإجابات.',
