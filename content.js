@@ -172,6 +172,36 @@ window.IFHAMHA = {
       pages: 17,
       href: 'https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v10/math-g8-term1-unit1.pdf',
       badge: 'متاح الآن'
+    },
+    {
+      id: 'math-g9-term1-unit2',
+      title: 'الوحدة ٢: الدالة التربيعية',
+      desc: 'الدالة التربيعية ورأس المنحنى واتجاه الفتح — مذاكرة مركزة وامتحان على الوحدة بالإجابات.',
+      subject: 'رياضيات',
+      level: 'ثالثة إعدادي',
+      pages: 24,
+      href: 'https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v11/math-g9-term1-unit2.pdf',
+      badge: 'متاح الآن'
+    },
+    {
+      id: 'math-g8-term1-unit2',
+      title: 'الوحدة ٢: الجبر — التحليل',
+      desc: 'التحليل بإخراج العامل المشترك الأكبر وتحليل المقدار الثلاثي — مذاكرة مركزة وامتحان على الوحدة بالإجابات.',
+      subject: 'رياضيات',
+      level: 'تانية إعدادي',
+      pages: 16,
+      href: 'https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v11/math-g8-term1-unit2.pdf',
+      badge: 'متاح الآن'
+    },
+    {
+      id: 'science-g8-term1-unit4',
+      title: 'الوحدة ٤: العمليات الجيولوجية',
+      desc: 'تغير سطح الأرض والعمليات الجيولوجية — مذاكرة مركزة وامتحان على الوحدة بالإجابات.',
+      subject: 'علوم',
+      level: 'تانية إعدادي',
+      pages: 11,
+      href: 'https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v11/science-g8-term1-unit4.pdf',
+      badge: 'متاح الآن'
     }
   ],
 
