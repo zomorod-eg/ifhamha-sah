@@ -114,6 +114,16 @@ window.IFHAMHA = {
       badge: 'متاح الآن'
     },
     {
+      id: 'social-g7-term1-unit1',
+      title: 'الوحدة ١: الملامح الطبيعية وحضاراتها القديمة لإفريقيا',
+      desc: 'الملامح الطبيعية وحضاراتها القديمة لإفريقيا — مذاكرة مركزة وامتحان على الوحدة بالإجابات.',
+      subject: 'دراسات',
+      level: 'أولى إعدادي',
+      pages: 12,
+      href: 'https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v27/social-g7-term1-unit1.pdf',
+      badge: 'متاح الآن'
+    },
+    {
       id: 'math-g7-term1-revision',
       title: 'مراجعة نهائية',
       desc: 'مراجعة نهائية على الترم الأول: جداول القوانين والفروق وامتحانين شاملين بنماذج الإجابة.',
