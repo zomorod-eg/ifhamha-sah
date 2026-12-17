@@ -119,8 +119,8 @@ window.IFHAMHA = {
       desc: 'أنواع التفاعلات الكيميائية وآثارها البيئية — مذاكرة مركزة وامتحان على الوحدة بالإجابات.',
       subject: 'علوم',
       level: 'ثالثة إعدادي',
-      pages: 20,
-      href: 'https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v12/science-g9-term1-unit1.pdf',
+      pages: 16,
+      href: 'https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v14/science-g9-term1-unit1.pdf',
       badge: 'متاح الآن'
     },
     {
@@ -139,8 +139,8 @@ window.IFHAMHA = {
       desc: 'التفاعلات الكيميائية وأنواعها — مذاكرة مركزة وامتحان على الوحدة بالإجابات.',
       subject: 'علوم',
       level: 'تانية إعدادي',
-      pages: 14,
-      href: 'https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v13/science-g8-term1-unit2.pdf',
+      pages: 16,
+      href: 'https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v14/science-g8-term1-unit2.pdf',
       badge: 'متاح الآن'
     },
     {
@@ -149,8 +149,8 @@ window.IFHAMHA = {
       desc: 'التيار الكهربي والمغناطيسية وتطبيقاتها — مذاكرة مركزة وامتحان على الوحدة بالإجابات.',
       subject: 'علوم',
       level: 'ثالثة إعدادي',
-      pages: 18,
-      href: 'https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v12/science-g9-term1-unit2.pdf',
+      pages: 14,
+      href: 'https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v14/science-g9-term1-unit2.pdf',
       badge: 'متاح الآن'
     },
     {
@@ -201,6 +201,16 @@ window.IFHAMHA = {
       level: 'تانية إعدادي',
       pages: 11,
       href: 'https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v13/science-g8-term1-unit4.pdf',
+      badge: 'متاح الآن'
+    },
+    {
+      id: 'science-g9-term1-unit3',
+      title: 'الوحدة ٣: تنوع الصفات في الكائنات',
+      desc: 'الوراثة وتنوع الصفات في الكائنات — مذاكرة مركزة وامتحان على الوحدة بالإجابات.',
+      subject: 'علوم',
+      level: 'ثالثة إعدادي',
+      pages: 13,
+      href: 'https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v14/science-g9-term1-unit3.pdf',
       badge: 'متاح الآن'
     }
   ],
