@@ -635,6 +635,76 @@ window.IFHAMHA = {
       badge: 'متاح الآن'
     },
     {
+      id: 'english-g7-term1-unit1',
+      title: 'الوحدة ١: Life in a Digital World',
+      desc: 'عالم رقمي: قراءة وكتابة وقواعد ومفردات، بنماذج إجابة كاملة.',
+      subject: 'إنجليزي',
+      level: 'أولى إعدادي',
+      pages: 10,
+      href: 'https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v38/english-g7-term1-unit1.pdf',
+      badge: 'متاح الآن'
+    },
+    {
+      id: 'english-g7-term1-unit2',
+      title: 'الوحدة ٢: Learning to Learn',
+      desc: 'اتعلم إزاي تتعلم: قراءة وكتابة وقواعد ومفردات، بنماذج إجابة كاملة.',
+      subject: 'إنجليزي',
+      level: 'أولى إعدادي',
+      pages: 10,
+      href: 'https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v38/english-g7-term1-unit2.pdf',
+      badge: 'متاح الآن'
+    },
+    {
+      id: 'english-g7-term1-unit3',
+      title: 'الوحدة ٣: Role Models',
+      desc: 'قدوة حسنة: قراءة وكتابة وقواعد ومفردات، بنماذج إجابة كاملة.',
+      subject: 'إنجليزي',
+      level: 'أولى إعدادي',
+      pages: 10,
+      href: 'https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v38/english-g7-term1-unit3.pdf',
+      badge: 'متاح الآن'
+    },
+    {
+      id: 'english-g7-term1-unit4',
+      title: 'الوحدة ٤: Smart Choices',
+      desc: 'اختيارات ذكية: قراءة وكتابة وقواعد ومفردات، بنماذج إجابة كاملة.',
+      subject: 'إنجليزي',
+      level: 'أولى إعدادي',
+      pages: 10,
+      href: 'https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v38/english-g7-term1-unit4.pdf',
+      badge: 'متاح الآن'
+    },
+    {
+      id: 'english-g7-term1-unit5',
+      title: 'الوحدة ٥: Future Dreams',
+      desc: 'أحلام المستقبل: قراءة وكتابة وقواعد ومفردات، بنماذج إجابة كاملة.',
+      subject: 'إنجليزي',
+      level: 'أولى إعدادي',
+      pages: 10,
+      href: 'https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v38/english-g7-term1-unit5.pdf',
+      badge: 'متاح الآن'
+    },
+    {
+      id: 'english-g7-term1-unit6',
+      title: 'الوحدة ٦: Global Citizens',
+      desc: 'مواطنون عالميون: قراءة وكتابة وقواعد ومفردات، بنماذج إجابة كاملة.',
+      subject: 'إنجليزي',
+      level: 'أولى إعدادي',
+      pages: 10,
+      href: 'https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v38/english-g7-term1-unit6.pdf',
+      badge: 'متاح الآن'
+    },
+    {
+      id: 'english-g7-term1-revision',
+      title: 'المراجعة النهائية على الوحدات ١–٦',
+      desc: 'الوحدات الستة في مراجعة واحدة: القواعد، بنك كلمات، وامتحان كامل بنموذج الإجابة.',
+      subject: 'إنجليزي',
+      level: 'أولى إعدادي',
+      pages: 14,
+      href: 'https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v38/english-g7-term1-revision.pdf',
+      badge: 'متاح الآن'
+    },
+    {
       id: 'arabic-g8-term1-unit1',
       title: 'الوحدة ١: انتمائي قوّتي',
       desc: 'مذاكرة كاملة من كتاب الوزارة — قواعد ونصوص وقراءة، وامتحان على الوحدة بالإجابات.',
