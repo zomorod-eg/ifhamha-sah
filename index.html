@@ -117,6 +117,30 @@
   .sec-head .bar{height:3px;flex:1 1 40px;border-radius:3px;background:linear-gradient(90deg,rgba(34,211,238,.55),transparent)}
   .sec-note{margin:0 0 14px;color:var(--muted);font-size:13.5px}
 
+  /* ---------- البحث ---------- */
+  .search{
+    display:flex;align-items:center;gap:8px;margin:0 0 12px;padding:8px 12px;
+    background:rgba(10,24,44,.85);border:1px solid var(--line);border-radius:14px;
+  }
+  .search:focus-within{border-color:rgba(250,204,21,.5);box-shadow:0 0 0 3px rgba(250,204,21,.12)}
+  .search svg{flex:0 0 auto;width:20px;height:20px;stroke:#93a7c0;fill:none;stroke-width:2;stroke-linecap:round}
+  .search input{
+    flex:1 1 auto;min-width:0;font-family:inherit;font-size:16px;color:var(--text);
+    background:transparent;border:0;outline:0;padding:6px 2px;
+  }
+  .search input::placeholder{color:#8399b4}
+  .search input::-webkit-search-cancel-button{-webkit-appearance:none;appearance:none}
+  .search-clear{
+    flex:0 0 auto;width:30px;height:30px;border-radius:50%;border:1px solid var(--line);
+    background:rgba(168,186,210,.10);color:#c3d8ee;font-family:inherit;font-size:17px;line-height:1;
+    cursor:pointer;
+  }
+  .search-clear[hidden]{display:none}
+  .search-empty{margin:8px 0 0;color:var(--muted);font-size:14px;text-align:center;padding:16px 0}
+  .search-empty[hidden]{display:none}
+  .hero-search{max-width:560px;margin:22px auto 0}
+  #files{scroll-margin-top:14px}
+
   /* ---------- filters ---------- */
   .filters{display:flex;gap:8px;overflow-x:auto;padding:2px 0 10px;margin-bottom:4px;scrollbar-width:none}
   .filters::-webkit-scrollbar{display:none}
@@ -279,6 +303,16 @@
       </a>
     </div>
     <p class="dl-note">للأندرويد — لو ظهرت رسالة «مصدر غير معروف» اسمح بيها.</p>
+    <div class="hero-search">
+
+    <div class="search" role="search">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20.2 20.2l-3.7-3.7"/></svg>
+      <input id="files-search" type="search" autocomplete="off" spellcheck="false" inputmode="search"
+             placeholder="دوّر على ملف — الاسم أو المادة أو الصف" aria-label="ابحث في الملفات"
+             aria-controls="files-grid">
+      <button class="search-clear" id="files-search-clear" type="button" aria-label="امسح البحث" hidden>&times;</button>
+    </div>
+    </div>
   </div>
 </header>
 
@@ -292,10 +326,12 @@
     </div>
     <p class="sec-note">ملفات مراجعة وحلول جاهزة للتحميل، مرتبة بالمادة والصف.</p>
 
+
     <div class="filters" id="files-stages" role="group" aria-label="فلتر الملفات بالمرحلة" hidden></div>
     <div class="filters" id="files-grades" role="group" aria-label="فلتر الملفات بالصف" hidden></div>
     <div class="filters" id="files-filters" role="group" aria-label="فلتر الملفات بالمادة" hidden></div>
 
+    <p class="search-empty" id="files-search-empty" hidden></p>
     <div class="grid" id="files-grid" aria-live="polite"></div>
   </section>
 
@@ -520,19 +556,89 @@
   files = sortItems(files);
   videos = sortItems(videos);
 
-  var fileState = { subject: null, stage: null, level: null };
+  var fileState = { subject: null, stage: null, level: null, query: '' };
+
+  /* ---------------- البحث ----------------
+     تطبيع عربي: الهمزات والتاء المربوطة والى/ي والتشكيل والأرقام العربي ما بيفرقوش،
+     وكل مادة/صف ليه كلمات مفتاحية (عربي + إنجليزي) عشان «رياضه» و«math» يوصلوا لنفس الحاجة. */
+  var AR_DIGITS = { '٠': '0', '١': '1', '٢': '2', '٣': '3', '٤': '4', '٥': '5', '٦': '6', '٧': '7', '٨': '8', '٩': '9' };
+  function norm(s) {
+    return String(s == null ? '' : s).toLowerCase()
+      .replace(/[\u064B-\u0652\u0670\u0640]/g, '')
+      .replace(/[أإآٱ]/g, 'ا')
+      .replace(/ى/g, 'ي')
+      .replace(/ؤ/g, 'و')
+      .replace(/ئ/g, 'ي')
+      .replace(/ة/g, 'ه')
+      .replace(/[٠-٩]/g, function (d) { return AR_DIGITS[d]; })
+      .replace(/[^a-z0-9\u0621-\u064A]+/g, ' ')
+      .replace(/\s+/g, ' ')
+      .trim();
+  }
+  var SUBJECT_ALIASES = {
+    'رياضيات': 'math maths mathematics رياضه رياضيات حساب جبر هندسه احصاء',
+    'علوم': 'science ساينس علوم',
+    'عربي': 'arabic عربى لغه عربيه نحو قراءه نصوص',
+    'دراسات': 'social studies دراسات اجتماعيات تاريخ جغرافيا',
+    'انجليزي': 'english انجليزي انجلش لغه انجليزيه'
+  };
+  var LEVEL_ALIASES = {
+    'سته ابتدائي': 'p6 primary6 grade6 prep0 الصف السادس الابتدائي',
+    'خامسه ابتدائي': 'p5 primary5 grade5 الصف الخامس الابتدائي',
+    'رابعه ابتدائي': 'p4 primary4 grade4 الصف الرابع الابتدائي',
+    'اولي اعدادي': 'prep1 g7 grade7 الصف الاول الاعدادي',
+    'تانيه اعدادي': 'prep2 g8 grade8 الصف الثاني الاعدادي',
+    'ثالثه اعدادي': 'prep3 g9 grade9 الصف الثالث الاعدادي',
+    'اولي ثانوي': 'sec1 grade10 الصف الاول الثانوي',
+    'تانيه ثانوي': 'sec2 grade11 الصف الثاني الثانوي',
+    'ثالثه ثانوي': 'sec3 grade12 الصف الثالث الثانوي'
+  };
+  function searchIndex(item) {
+    var parts = [item.title, item.desc, item.subject, item.level, item.badge];
+    var subj = SUBJECT_ALIASES[norm(item.subject)];
+    var lvl = LEVEL_ALIASES[norm(item.level)];
+    if (subj) parts.push(subj);
+    if (lvl) parts.push(lvl);
+    return ' ' + norm(parts.join(' ')) + ' ';
+  }
+  files.forEach(function (f) { f._search = searchIndex(f); });
+  function matchesQuery(item, q) {
+    if (!q) return true;
+    var hay = item._search || '';
+    var tokens = q.split(' ').filter(Boolean);
+    for (var i = 0; i < tokens.length; i++) {
+      if (hay.indexOf(tokens[i]) === -1) return false;
+    }
+    return true;
+  }
 
   function renderFilesState() {
     filesGrid.innerHTML = '';
+    var q = norm(fileState.query);
     var list = files.filter(function (f) {
       if (fileState.subject && f.subject !== fileState.subject) return false;
       if (fileState.level && f.level !== fileState.level) return false;
       if (fileState.stage && stageOf(f.level) !== fileState.stage) return false;
-      return true;
+      return matchesQuery(f, q);
     });
-    if (!list.length) filesGrid.appendChild(el('p', 'empty', 'لسه مفيش ملفات هنا — أول ملف جاي قريب.'));
+    var countEl = document.getElementById('files-count');
+    if (countEl) {
+      countEl.textContent = q
+        ? (list.length ? countLabel(list.length, 'نتيجة واحدة', 'نتيجتين', 'نتايج', 'نتيجة', 'مفيش نتايج') : 'مفيش نتايج')
+        : countLabel(list.length, 'ملف واحد', 'ملفين', 'ملفات', 'ملف', 'مفيش ملفات');
+    }
+    var emptyEl = document.getElementById('files-search-empty');
+    if (emptyEl) {
+      if (q && !list.length) {
+        emptyEl.textContent = 'مفيش نتايج لـ «' + String(fileState.query || '').trim() + '» — جرّب كلمة تانية، أو امسح البحث تشوف كل الملفات.';
+        emptyEl.hidden = false;
+      } else {
+        emptyEl.hidden = true;
+      }
+    }
+    if (!list.length && !q) filesGrid.appendChild(el('p', 'empty', 'لسه مفيش ملفات هنا — أول ملف جاي قريب.'));
     list.forEach(function (f) { filesGrid.appendChild(fileCard(f)); });
-    filesGrid.appendChild(soonCard('كل ملف جديد بينزل هنا في مكانه، بنفس الترتيب.'));
+    if (!q) filesGrid.appendChild(soonCard('كل ملف جديد بينزل هنا في مكانه، بنفس الترتيب.'));
   }
 
   /* فلتر المرحلة والصف — بيظهر بس لما يبقى فيه أكتر من مرحلة أو أكتر من صف */
@@ -616,6 +722,61 @@
   paintStageFilters();
   renderFilesState();
   renderVideos(null);
+
+  /* خانة البحث: نتايج فورية وانت بتكتب، وبتشتغل مع فلتر المادة والصف */
+  (function () {
+    var input = document.getElementById('files-search');
+    var clearBtn = document.getElementById('files-search-clear');
+    if (!input) return;
+    var timer = null;
+    function apply(v) {
+      fileState.query = v;
+      renderFilesState();
+    }
+    var jumped = false;
+    input.addEventListener('input', function () {
+      var v = input.value;
+      if (clearBtn) clearBtn.hidden = !v;
+      if (v && !jumped) {
+        jumped = true;
+        var filesSec = document.getElementById('files');
+        if (filesSec && filesSec.getBoundingClientRect().top > window.innerHeight * 0.6) {
+          try { filesSec.scrollIntoView({ behavior: 'smooth', block: 'start' }); } catch (err) { filesSec.scrollIntoView(); }
+        }
+      }
+      if (!v) jumped = false;
+      clearTimeout(timer);
+      timer = setTimeout(function () { apply(v); }, 110);
+    });
+    input.addEventListener('keydown', function (e) {
+      if (e.key === 'Enter') {
+        e.preventDefault();
+        clearTimeout(timer);
+        apply(input.value);
+      } else if (e.key === 'Escape') {
+        input.value = '';
+        if (clearBtn) clearBtn.hidden = true;
+        clearTimeout(timer);
+        apply('');
+      }
+    });
+    var initial = '';
+    try { initial = new URLSearchParams(location.search).get('q') || ''; } catch (err) {}
+    if (initial) {
+      input.value = initial;
+      if (clearBtn) clearBtn.hidden = false;
+      apply(initial);
+    }
+    if (clearBtn) {
+      clearBtn.addEventListener('click', function () {
+        input.value = '';
+        clearBtn.hidden = true;
+        clearTimeout(timer);
+        apply('');
+        input.focus();
+      });
+    }
+  })();
 
   /* ---------------- مشغل الفيديو ---------------- */
   var modal = document.getElementById('modal');
