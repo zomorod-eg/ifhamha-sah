@@ -42,6 +42,46 @@ window.IFHAMHA = {
       pages: 20,
       href: 'https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v2/science-100-mcq-g9-term1.pdf',
       badge: 'متاح الآن'
+    },
+    {
+      id: 'science-g7-term1-unit1',
+      title: 'الوحدة ١: المادة',
+      desc: 'تركيب الذرة، الجدول الدوري، المادة وخواصها، والروابط الكيميائية — مذاكرة مركزة وامتحان شامل.',
+      subject: 'علوم',
+      level: 'أولى إعدادي',
+      pages: 14,
+      href: 'https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v3/science-g7-term1-unit1.pdf',
+      badge: 'متاح الآن'
+    },
+    {
+      id: 'science-g7-term1-unit2',
+      title: 'الوحدة ٢: مجالات القوى',
+      desc: 'القوى الكهربية والمغناطيسية والجاذبية — مذاكرة مركزة وامتحان شامل.',
+      subject: 'علوم',
+      level: 'أولى إعدادي',
+      pages: 15,
+      href: 'https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v3/science-g7-term1-unit2.pdf',
+      badge: 'متاح الآن'
+    },
+    {
+      id: 'science-g7-term1-unit3',
+      title: 'الوحدة ٣: الكائنات الحية — تركيبها وعملياتها',
+      desc: 'الخلايا والحياة وعمليات الكائنات الحية — مذاكرة مركزة وامتحان شامل.',
+      subject: 'علوم',
+      level: 'أولى إعدادي',
+      pages: 17,
+      href: 'https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v3/science-g7-term1-unit3.pdf',
+      badge: 'متاح الآن'
+    },
+    {
+      id: 'science-g7-term1-unit4',
+      title: 'الوحدة ٤: نظام الأرض والشمس والقمر',
+      desc: 'الأرض والنظام الشمسي والقمر والمد والجزر — مذاكرة مركزة وامتحان شامل.',
+      subject: 'علوم',
+      level: 'أولى إعدادي',
+      pages: 14,
+      href: 'https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v3/science-g7-term1-unit4.pdf',
+      badge: 'متاح الآن'
     }
   ],
 
