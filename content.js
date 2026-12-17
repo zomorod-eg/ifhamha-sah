@@ -835,6 +835,16 @@ window.IFHAMHA = {
       badge: 'متاح الآن'
     },
     {
+      id: 'social-p6-term1-unit3',
+      title: 'الوحدة الثالثة: وطننا العربي والتنمية الاقتصادية',
+      desc: 'وطننا العربي والتنمية الاقتصادية — مذاكرة كاملة وامتحان على الوحدة بالإجابات.',
+      subject: 'دراسات',
+      level: 'ستة ابتدائي',
+      pages: 12,
+      href: 'https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v39/social-p6-term1-unit3.pdf',
+      badge: 'متاح الآن'
+    },
+    {
       id: 'arabic-g8-term1-unit1',
       title: 'الوحدة ١: انتمائي قوّتي',
       desc: 'مذاكرة كاملة من كتاب الوزارة — قواعد ونصوص وقراءة، وامتحان على الوحدة بالإجابات.',
