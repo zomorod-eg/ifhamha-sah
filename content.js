@@ -124,6 +124,16 @@ window.IFHAMHA = {
       badge: 'متاح الآن'
     },
     {
+      id: 'math-g7-term1-unit3',
+      title: 'الوحدة ٣: الهندسة',
+      desc: 'الهندسة — مذاكرة مركزة وامتحان على الوحدة بالإجابات.',
+      subject: 'رياضيات',
+      level: 'أولى إعدادي',
+      pages: 35,
+      href: 'https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v28/math-g7-term1-unit3.pdf',
+      badge: 'متاح الآن'
+    },
+    {
       id: 'math-g7-term1-unit4',
       title: 'الوحدة ٤: الإحصاء',
       desc: 'الإحصاء — مذاكرة مركزة وامتحان على الوحدة بالإجابات.',
