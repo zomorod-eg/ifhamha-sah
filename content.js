@@ -484,6 +484,16 @@ window.IFHAMHA = {
       badge: 'متاح الآن'
     },
     {
+      id: 'english-g9-term1-unit6',
+      title: 'الوحدة ٦: ليه بنحب القصص (Why Do We Like Stories)',
+      desc: 'القصص والحكايات: قراءة وكتابة وقواعد ومفردات، بنماذج إجابة كاملة.',
+      subject: 'إنجليزي',
+      level: 'ثالثة إعدادي',
+      pages: 11,
+      href: 'https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v33/english-g9-term1-unit6.pdf',
+      badge: 'متاح الآن'
+    },
+    {
       id: 'english-g9-term1-revision',
       title: 'المراجعة النهائية على الوحدات ١–٤ (Final Revision)',
       desc: 'القواعد الأربعة في صفحة، بنك كلمات الوحدات الأربع، وامتحان كامل بنموذج الإجابة.',
