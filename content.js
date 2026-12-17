@@ -174,6 +174,16 @@ window.IFHAMHA = {
       badge: 'متاح الآن'
     },
     {
+      id: 'social-g7-term1-unit4',
+      title: 'الوحدة ٤: علاقة مصر بإفريقيا خلال العصور الوسطى',
+      desc: 'علاقة مصر بإفريقيا خلال العصور الوسطى — مذاكرة مركزة وامتحان ٥٠ درجة بنموذج الإجابة.',
+      subject: 'دراسات',
+      level: 'أولى إعدادي',
+      pages: 12,
+      href: 'https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v29/social-g7-term1-unit4.pdf',
+      badge: 'متاح الآن'
+    },
+    {
       id: 'math-g7-term1-revision',
       title: 'مراجعة نهائية',
       desc: 'مراجعة نهائية على الترم الأول: جداول القوانين والفروق وامتحانين شاملين بنماذج الإجابة.',
