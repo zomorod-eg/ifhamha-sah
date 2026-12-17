@@ -94,6 +94,16 @@ window.IFHAMHA = {
       badge: 'متاح الآن'
     },
     {
+      id: 'math-g7-term1-unit2',
+      title: 'الوحدة ٢: الجبر — التعبيرات والحدود الجبرية',
+      desc: 'التعبيرات والحدود الجبرية والعمليات عليها — مذاكرة مركزة وامتحان على الوحدة بالإجابات.',
+      subject: 'رياضيات',
+      level: 'أولى إعدادي',
+      pages: 18,
+      href: 'https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v7/math-g7-term1-unit2.pdf',
+      badge: 'متاح الآن'
+    },
+    {
       id: 'math-g9-term1-unit1',
       title: 'الوحدة ١: الأعداد والعمليات عليها — القوى',
       desc: 'القوى والأسس وقوة القوة والأس السالب — مذاكرة مركزة وامتحان الوحدة (31 سؤال) بالإجابات.',
