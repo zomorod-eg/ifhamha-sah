@@ -458,6 +458,34 @@
   var files = DATA.files || [];
   var videos = DATA.videos || [];
 
+  /* ترتيب ثابت: الصف، وبعده المادة، وبعده رقم الوحدة — مش بترتيب الإضافة */
+  var LEVEL_ORDER = ['أولى إعدادي', 'تانية إعدادي', 'ثالثة إعدادي', 'أولى ثانوي', 'تانية ثانوي', 'ثالثة ثانوي'];
+  var SUBJECT_ORDER = ['علوم', 'رياضيات', 'عربي', 'دراسات', 'إنجليزي'];
+
+  function rankOf(list, value) {
+    var i = list.indexOf(value);
+    return i === -1 ? 99 : i;
+  }
+
+  function unitNo(item) {
+    var text = String(item.title || '') + ' ' + String(item.id || '');
+    var m = text.match(/الوحدة\s*([٠-٩0-9]+)/) || text.match(/unit([0-9]+)/);
+    if (!m) return 99;
+    var ar = '٠١٢٣٤٥٦٧٨٩';
+    return parseInt(String(m[1]).replace(/[٠-٩]/g, function (c) { return String(ar.indexOf(c)); }), 10) || 99;
+  }
+
+  function sortItems(list) {
+    return list.slice().sort(function (a, b) {
+      return (rankOf(LEVEL_ORDER, a.level) - rankOf(LEVEL_ORDER, b.level)) ||
+             (rankOf(SUBJECT_ORDER, a.subject) - rankOf(SUBJECT_ORDER, b.subject)) ||
+             (unitNo(a) - unitNo(b));
+    });
+  }
+
+  files = sortItems(files);
+  videos = sortItems(videos);
+
   function renderFiles(filter) {
     filesGrid.innerHTML = '';
     var list = files.filter(function (f) { return !filter || f.subject === filter; });
