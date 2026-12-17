@@ -102,6 +102,16 @@ window.IFHAMHA = {
       pages: 12,
       href: 'https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v5/math-g9-term1-unit1.pdf',
       badge: 'متاح الآن'
+    },
+    {
+      id: 'science-g9-term1-unit1',
+      title: 'الوحدة ١: التفاعلات الكيميائية وآثارها البيئية',
+      desc: 'أنواع التفاعلات الكيميائية وآثارها البيئية — مذاكرة مركزة وامتحان على الوحدة بالإجابات.',
+      subject: 'علوم',
+      level: 'ثالثة إعدادي',
+      pages: 27,
+      href: 'https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v6/science-g9-term1-unit1.pdf',
+      badge: 'متاح الآن'
     }
   ],
 
