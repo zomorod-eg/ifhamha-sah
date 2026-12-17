@@ -384,6 +384,16 @@ window.IFHAMHA = {
       badge: 'متاح الآن'
     },
     {
+      id: 'social-g8-term1-unit2',
+      title: 'الوحدة ٢: الحضارات القديمة في قارة آسيا وعلاقتها بمصر',
+      desc: 'الحضارات القديمة في قارة آسيا وعلاقتها بمصر — مذاكرة مركزة وامتحان ٣٠ درجة بنموذج الإجابة.',
+      subject: 'دراسات',
+      level: 'تانية إعدادي',
+      pages: 16,
+      href: 'https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v29/social-g8-term1-unit2.pdf',
+      badge: 'متاح الآن'
+    },
+    {
       id: 'science-g8-term1-unit4',
       title: 'الوحدة ٤: العمليات الجيولوجية',
       desc: 'تغير سطح الأرض والعمليات الجيولوجية — مذاكرة مركزة وامتحان على الوحدة بالإجابات.',
