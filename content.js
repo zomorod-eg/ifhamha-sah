@@ -82,6 +82,26 @@ window.IFHAMHA = {
       pages: 14,
       href: 'https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v3/science-g7-term1-unit4.pdf',
       badge: 'متاح الآن'
+    },
+    {
+      id: 'math-g7-term1-unit1',
+      title: 'الوحدة ١: الأعداد والعمليات عليها — التناسب',
+      desc: 'النسبة والتناسب ومقياس الرسم والضرب التبادلي — مذاكرة مركزة وامتحان على الوحدة بالإجابات.',
+      subject: 'رياضيات',
+      level: 'أولى إعدادي',
+      pages: 21,
+      href: 'https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v4/math-g7-term1-unit1.pdf',
+      badge: 'متاح الآن'
+    },
+    {
+      id: 'math-g9-term1-unit1',
+      title: 'الوحدة ١: الأعداد والعمليات عليها — القوى',
+      desc: 'القوى والأسس وقوة القوة والأس السالب — مذاكرة مركزة وامتحان الوحدة (31 سؤال) بالإجابات.',
+      subject: 'رياضيات',
+      level: 'ثالثة إعدادي',
+      pages: 12,
+      href: 'https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v4/math-g9-term1-unit1.pdf',
+      badge: 'متاح الآن'
     }
   ],
 
