@@ -354,6 +354,16 @@ window.IFHAMHA = {
       badge: 'متاح الآن'
     },
     {
+      id: 'math-g8-term1-exams',
+      title: 'امتحانات شاملة',
+      desc: '3 امتحانات شاملة على منهج الترم كله — 60 درجة لكل امتحان ونموذج الإجابة في صفحة لوحده.',
+      subject: 'رياضيات',
+      level: 'تانية إعدادي',
+      pages: 12,
+      href: 'https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v29/math-g8-term1-exams.pdf',
+      badge: 'متاح الآن'
+    },
+    {
       id: 'social-g8-term1-unit1',
       title: 'الوحدة ١: الملاحم الطبيعية لقارتي آسيا وأوروبا',
       desc: 'الملاحم الطبيعية لقارتي آسيا وأوروبا — مذاكرة مركزة وامتحان على الوحدة بالإجابات.',
