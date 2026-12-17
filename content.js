@@ -204,6 +204,16 @@ window.IFHAMHA = {
       badge: 'متاح الآن'
     },
     {
+      id: 'math-g9-term1-revision',
+      title: 'مراجعة نهائية وامتحانات شاملة',
+      desc: 'خلاصة وحدات الترم الأربع في الرياضيات مع امتحانات شاملة بنماذج الإجابة.',
+      subject: 'رياضيات',
+      level: 'ثالثة إعدادي',
+      pages: 11,
+      href: 'https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v21/math-g9-term1-revision.pdf',
+      badge: 'متاح الآن'
+    },
+    {
       id: 'social-g9-term1-unit1',
       title: 'الوحدة ١: قارات العالم الجديد والكشوف الجغرافية',
       desc: 'قارات العالم الجديد والكشوف الجغرافية — مذاكرة مركزة وامتحان على الوحدة بالإجابات.',
