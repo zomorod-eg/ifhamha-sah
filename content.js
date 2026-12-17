@@ -434,6 +434,56 @@ window.IFHAMHA = {
       badge: 'متاح الآن'
     },
     {
+      id: 'english-g9-term1-unit1',
+      title: 'الوحدة ١: الهوية الشخصية (Personal Identity)',
+      desc: 'مذاكرة كاملة من كتاب الوزارة: قراءة وكتابة وقواعد ومفردات الوحدة، بنماذج إجابة كاملة.',
+      subject: 'إنجليزي',
+      level: 'ثالثة إعدادي',
+      pages: 10,
+      href: 'https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v33/english-g9-term1-unit1.pdf',
+      badge: 'متاح الآن'
+    },
+    {
+      id: 'english-g9-term1-unit2',
+      title: 'الوحدة ٢: التواصل مع العيلة والأصحاب (Communication)',
+      desc: 'التواصل مع العيلة والأصحاب: قراءة وكتابة وقواعد ومفردات، بنماذج إجابة كاملة.',
+      subject: 'إنجليزي',
+      level: 'ثالثة إعدادي',
+      pages: 10,
+      href: 'https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v33/english-g9-term1-unit2.pdf',
+      badge: 'متاح الآن'
+    },
+    {
+      id: 'english-g9-term1-unit3',
+      title: 'الوحدة ٣: الذكاء الاصطناعي (Artificial Intelligence)',
+      desc: 'الذكاء الاصطناعي: قراءة وكتابة وقواعد ومفردات، بنماذج إجابة كاملة.',
+      subject: 'إنجليزي',
+      level: 'ثالثة إعدادي',
+      pages: 10,
+      href: 'https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v33/english-g9-term1-unit3.pdf',
+      badge: 'متاح الآن'
+    },
+    {
+      id: 'english-g9-term1-unit4',
+      title: 'الوحدة ٤: وقت الشاشات (Screen Time)',
+      desc: 'وقت الشاشات: قراءة وكتابة وقواعد ومفردات، بنماذج إجابة كاملة.',
+      subject: 'إنجليزي',
+      level: 'ثالثة إعدادي',
+      pages: 10,
+      href: 'https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v33/english-g9-term1-unit4.pdf',
+      badge: 'متاح الآن'
+    },
+    {
+      id: 'english-g9-term1-revision',
+      title: 'المراجعة النهائية على الوحدات ١–٤ (Final Revision)',
+      desc: 'القواعد الأربعة في صفحة، بنك كلمات الوحدات الأربع، وامتحان كامل بنموذج الإجابة.',
+      subject: 'إنجليزي',
+      level: 'ثالثة إعدادي',
+      pages: 11,
+      href: 'https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v33/english-g9-term1-revision.pdf',
+      badge: 'متاح الآن'
+    },
+    {
       id: 'math-g8-term1-unit2',
       title: 'الوحدة ٢: الجبر والتحليل',
       desc: 'الجبر والتحليل — مذاكرة مركزة وامتحان على الوحدة بالإجابات.',
