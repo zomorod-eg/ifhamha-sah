@@ -810,7 +810,7 @@ window.IFHAMHA = {
       desc: 'طبيعتنا — مذاكرة كاملة وامتحان على الوحدة بالإجابات.',
       subject: 'إنجليزي',
       level: 'ستة ابتدائي',
-      pages: 11,
+      pages: 10,
       href: 'https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v39/english-p6-term1-unit2.pdf',
       badge: 'متاح الآن'
     },
