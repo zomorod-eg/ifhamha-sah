@@ -194,7 +194,7 @@ window.IFHAMHA = {
       subject: 'رياضيات',
       level: 'أولى إعدادي',
       pages: 24,
-      href: 'https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v41/math-g7-term1-unit1.pdf',
+      href: 'https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v42/math-g7-term1-unit1.pdf',
       badge: 'متاح الآن'
     },
     {
@@ -204,7 +204,7 @@ window.IFHAMHA = {
       subject: 'رياضيات',
       level: 'أولى إعدادي',
       pages: 19,
-      href: 'https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v41/math-g7-term1-unit2.pdf',
+      href: 'https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v42/math-g7-term1-unit2.pdf',
       badge: 'متاح الآن'
     },
     {
@@ -224,7 +224,7 @@ window.IFHAMHA = {
       subject: 'رياضيات',
       level: 'أولى إعدادي',
       pages: 14,
-      href: 'https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v41/math-g7-term1-unit4.pdf',
+      href: 'https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v42/math-g7-term1-unit4.pdf',
       badge: 'متاح الآن'
     },
     {
@@ -286,7 +286,7 @@ window.IFHAMHA = {
       level: 'أولى إعدادي',
       pages: 13,
       poster: 'assets/posters/math-g7-term1-revision.jpg',
-      href: 'https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v41/math-g7-term1-revision.pdf',
+      href: 'https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v42/math-g7-term1-revision.pdf',
       badge: 'متاح الآن'
     },
     {
@@ -306,7 +306,7 @@ window.IFHAMHA = {
       subject: 'رياضيات',
       level: 'ثالثة إعدادي',
       pages: 11,
-      href: 'https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v41/math-g9-term1-unit1.pdf',
+      href: 'https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v42/math-g9-term1-unit1.pdf',
       badge: 'متاح الآن'
     },
     {
@@ -376,7 +376,7 @@ window.IFHAMHA = {
       subject: 'رياضيات',
       level: 'ثالثة إعدادي',
       pages: 23,
-      href: 'https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v41/math-g9-term1-unit2.pdf',
+      href: 'https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v42/math-g9-term1-unit2.pdf',
       badge: 'متاح الآن'
     },
     {
@@ -386,7 +386,7 @@ window.IFHAMHA = {
       subject: 'رياضيات',
       level: 'ثالثة إعدادي',
       pages: 19,
-      href: 'https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v41/math-g9-term1-unit3.pdf',
+      href: 'https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v42/math-g9-term1-unit3.pdf',
       badge: 'متاح الآن'
     },
     {
@@ -396,7 +396,7 @@ window.IFHAMHA = {
       subject: 'رياضيات',
       level: 'ثالثة إعدادي',
       pages: 10,
-      href: 'https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v41/math-g9-term1-unit4.pdf',
+      href: 'https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v42/math-g9-term1-unit4.pdf',
       badge: 'متاح الآن'
     },
     {
@@ -407,7 +407,7 @@ window.IFHAMHA = {
       level: 'ثالثة إعدادي',
       pages: 15,
       poster: 'assets/posters/math-g9-term1-revision.jpg',
-      href: 'https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v41/math-g9-term1-revision.pdf',
+      href: 'https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v42/math-g9-term1-revision.pdf',
       badge: 'متاح الآن'
     },
     {
@@ -417,7 +417,7 @@ window.IFHAMHA = {
       subject: 'رياضيات',
       level: 'ثالثة إعدادي',
       pages: 5,
-      href: 'https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v41/math-g9-term1-exams-1.pdf',
+      href: 'https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v42/math-g9-term1-exams-1.pdf',
       badge: 'متاح الآن'
     },
     {
@@ -427,7 +427,7 @@ window.IFHAMHA = {
       subject: 'رياضيات',
       level: 'ثالثة إعدادي',
       pages: 5,
-      href: 'https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v41/math-g9-term1-exams-2.pdf',
+      href: 'https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v42/math-g9-term1-exams-2.pdf',
       badge: 'متاح الآن'
     },
     {
@@ -437,7 +437,7 @@ window.IFHAMHA = {
       subject: 'رياضيات',
       level: 'ثالثة إعدادي',
       pages: 5,
-      href: 'https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v41/math-g9-term1-exams-3.pdf',
+      href: 'https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v42/math-g9-term1-exams-3.pdf',
       badge: 'متاح الآن'
     },
     {
@@ -740,7 +740,7 @@ window.IFHAMHA = {
       subject: 'رياضيات',
       level: 'ستة ابتدائي',
       pages: 12,
-      href: 'https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v41/math-p6-term1-unit1.pdf',
+      href: 'https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v42/math-p6-term1-unit1.pdf',
       badge: 'متاح الآن'
     },
     {
@@ -780,7 +780,7 @@ window.IFHAMHA = {
       subject: 'رياضيات',
       level: 'ستة ابتدائي',
       pages: 16,
-      href: 'https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v41/math-p6-term1-unit2.pdf',
+      href: 'https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v42/math-p6-term1-unit2.pdf',
       badge: 'متاح الآن'
     },
     {
@@ -931,7 +931,7 @@ window.IFHAMHA = {
       subject: 'رياضيات',
       level: 'ستة ابتدائي',
       pages: 12,
-      href: 'https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v41/math-p6-term1-unit4.pdf',
+      href: 'https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v42/math-p6-term1-unit4.pdf',
       badge: 'متاح الآن'
     },
     {
@@ -951,7 +951,7 @@ window.IFHAMHA = {
       subject: 'رياضيات',
       level: 'ستة ابتدائي',
       pages: 14,
-      href: 'https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v41/math-p6-term1-unit5.pdf',
+      href: 'https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v42/math-p6-term1-unit5.pdf',
       badge: 'متاح الآن'
     },
     {
@@ -1024,7 +1024,7 @@ window.IFHAMHA = {
       level: 'ستة ابتدائي',
       pages: 13,
       poster: 'assets/posters/math-p6-term1-revision.jpg',
-      href: 'https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v41/math-p6-term1-revision.pdf',
+      href: 'https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v42/math-p6-term1-revision.pdf',
       badge: 'متاح الآن'
     },
     {
