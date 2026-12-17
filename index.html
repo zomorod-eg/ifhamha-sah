@@ -278,6 +278,8 @@
     </div>
     <p class="sec-note">ملفات مراجعة وحلول جاهزة للتحميل، مرتبة بالمادة والصف.</p>
 
+    <div class="filters" id="files-stages" role="group" aria-label="فلتر الملفات بالمرحلة" hidden></div>
+    <div class="filters" id="files-grades" role="group" aria-label="فلتر الملفات بالصف" hidden></div>
     <div class="filters" id="files-filters" role="group" aria-label="فلتر الملفات بالمادة" hidden></div>
 
     <div class="grid" id="files-grid" aria-live="polite"></div>
@@ -322,7 +324,7 @@
   </div>
 </div>
 
-<script src="content.js?v=61"></script>
+<script src="content.js?v=62"></script>
 <script>
 (function () {
   var DATA = window.IFHAMHA || { files: [], videos: [] };
@@ -459,7 +461,14 @@
   var videos = DATA.videos || [];
 
   /* ترتيب ثابت: الصف، وبعده المادة، وبعده رقم الوحدة — مش بترتيب الإضافة */
-  var LEVEL_ORDER = ['أولى إعدادي', 'تانية إعدادي', 'ثالثة إعدادي', 'أولى ثانوي', 'تانية ثانوي', 'ثالثة ثانوي'];
+  var LEVEL_ORDER = ['ستة ابتدائي', 'خامسة ابتدائي', 'رابعة ابتدائي', 'أولى إعدادي', 'تانية إعدادي', 'ثالثة إعدادي', 'أولى ثانوي', 'تانية ثانوي', 'ثالثة ثانوي'];
+  var STAGE_ORDER = ['ابتدائي', 'إعدادي', 'ثانوي'];
+  function stageOf(level) {
+    var v = String(level || '');
+    if (v.indexOf('ابتدائي') !== -1) return 'ابتدائي';
+    if (v.indexOf('ثانوي') !== -1) return 'ثانوي';
+    return 'إعدادي';
+  }
   var SUBJECT_ORDER = ['علوم', 'رياضيات', 'عربي', 'دراسات', 'دراسات اجتماعية', 'إنجليزي'];
 
   function rankOf(list, value) {
@@ -486,12 +495,78 @@
   files = sortItems(files);
   videos = sortItems(videos);
 
-  function renderFiles(filter) {
+  var fileState = { subject: null, stage: null, level: null };
+
+  function renderFilesState() {
     filesGrid.innerHTML = '';
-    var list = files.filter(function (f) { return !filter || f.subject === filter; });
+    var list = files.filter(function (f) {
+      if (fileState.subject && f.subject !== fileState.subject) return false;
+      if (fileState.level && f.level !== fileState.level) return false;
+      if (fileState.stage && stageOf(f.level) !== fileState.stage) return false;
+      return true;
+    });
     if (!list.length) filesGrid.appendChild(el('p', 'empty', 'لسه مفيش ملفات هنا — أول ملف جاي قريب.'));
     list.forEach(function (f) { filesGrid.appendChild(fileCard(f)); });
     filesGrid.appendChild(soonCard('كل ملف جديد بينزل هنا في مكانه، بنفس الترتيب.'));
+  }
+
+  /* فلتر المرحلة والصف — بيظهر بس لما يبقى فيه أكتر من مرحلة أو أكتر من صف */
+  function chipRow(box, values, current, onPick) {
+    box.innerHTML = '';
+    if (!values.length) { box.hidden = true; return; }
+    box.hidden = false;
+    values.forEach(function (v) {
+      var b = el('button', 'filter', esc(v === null ? 'الكل' : v));
+      b.type = 'button';
+      b.setAttribute('aria-pressed', current === v ? 'true' : 'false');
+      b.addEventListener('click', function () { onPick(v); });
+      box.appendChild(b);
+    });
+  }
+
+  function levelsOfStage(stage) {
+    var out = [];
+    files.forEach(function (f) {
+      if (stage && stageOf(f.level) !== stage) return;
+      if (f.level && out.indexOf(f.level) === -1) out.push(f.level);
+    });
+    out.sort(function (a, b) { return rankOf(LEVEL_ORDER, a) - rankOf(LEVEL_ORDER, b); });
+    return out;
+  }
+
+  function paintStageFilters() {
+    var stageBox = document.getElementById('files-stages');
+    var gradeBox = document.getElementById('files-grades');
+    var stages = [];
+    files.forEach(function (f) {
+      var st = stageOf(f.level);
+      if (stages.indexOf(st) === -1) stages.push(st);
+    });
+    stages.sort(function (a, b) { return rankOf(STAGE_ORDER, a) - rankOf(STAGE_ORDER, b); });
+
+    if (stages.length < 2) {
+      stageBox.hidden = true; stageBox.innerHTML = '';
+      fileState.stage = null;
+    } else {
+      chipRow(stageBox, [null].concat(stages), fileState.stage, function (v) {
+        fileState.stage = v;
+        fileState.level = null;
+        paintStageFilters();
+        renderFilesState();
+      });
+    }
+
+    var levels = levelsOfStage(fileState.stage);
+    if (levels.length < 2) {
+      gradeBox.hidden = true; gradeBox.innerHTML = '';
+      if (levels.length === 1) fileState.level = null;
+    } else {
+      chipRow(gradeBox, [null].concat(levels), fileState.level, function (v) {
+        fileState.level = v;
+        paintStageFilters();
+        renderFilesState();
+      });
+    }
   }
 
   function renderVideos(filter) {
@@ -508,9 +583,13 @@
   document.getElementById('videos-count').textContent =
     countLabel(videos.length, 'فيديو واحد', 'فيديوين', 'فيديوهات', 'فيديو', 'مفيش فيديوهات');
 
-  buildFilters(files, document.getElementById('files-filters'), renderFiles);
+  buildFilters(files, document.getElementById('files-filters'), function (subject) {
+    fileState.subject = subject;
+    renderFilesState();
+  });
   buildFilters(videos, document.getElementById('videos-filters'), renderVideos);
-  renderFiles(null);
+  paintStageFilters();
+  renderFilesState();
   renderVideos(null);
 
   /* ---------------- مشغل الفيديو ---------------- */
