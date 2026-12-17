@@ -484,6 +484,16 @@ window.IFHAMHA = {
       badge: 'متاح الآن'
     },
     {
+      id: 'social-g8-term1-revision',
+      title: 'مراجعة شاملة على الترم الأول',
+      desc: 'ملخص سريع للوحدات الأربع: أهم التعريفات والتواريخ والأرقام وجدول فروق وأخطاء بتتكرر، وبعدها امتحان شامل ٦٠ درجة على نمط الوزارة بنموذج الإجابة.',
+      subject: 'دراسات',
+      level: 'تانية إعدادي',
+      pages: 13,
+      href: 'https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v30/social-g8-term1-revision.pdf',
+      badge: 'متاح الآن'
+    },
+    {
       id: 'science-g8-term1-unit4',
       title: 'الوحدة ٤: العمليات الجيولوجية',
       desc: 'تغير سطح الأرض والعمليات الجيولوجية — مذاكرة مركزة وامتحان على الوحدة بالإجابات.',
