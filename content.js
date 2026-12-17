@@ -164,6 +164,16 @@ window.IFHAMHA = {
       badge: 'متاح الآن'
     },
     {
+      id: 'social-g7-term1-unit3',
+      title: 'الوحدة ٣: النظم البيئية في قارة إفريقيا',
+      desc: 'النظم البيئية في قارة إفريقيا — مذاكرة مركزة وامتحان ٥٠ درجة بنموذج الإجابة.',
+      subject: 'دراسات',
+      level: 'أولى إعدادي',
+      pages: 12,
+      href: 'https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v28/social-g7-term1-unit3.pdf',
+      badge: 'متاح الآن'
+    },
+    {
       id: 'math-g7-term1-revision',
       title: 'مراجعة نهائية',
       desc: 'مراجعة نهائية على الترم الأول: جداول القوانين والفروق وامتحانين شاملين بنماذج الإجابة.',
