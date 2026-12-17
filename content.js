@@ -875,6 +875,16 @@ window.IFHAMHA = {
       badge: 'متاح الآن'
     },
     {
+      id: 'math-p6-term1-unit3',
+      title: 'الوحدة الثالثة: المقادير الجبرية',
+      desc: 'المقادير الجبرية — مذاكرة كاملة وامتحان على الوحدة بالإجابات، مع تصحيح المثال المطبوع بغلط في ص٥٢ من كتاب الوزارة.',
+      subject: 'رياضيات',
+      level: 'ستة ابتدائي',
+      pages: 14,
+      href: 'https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v39/math-p6-term1-unit3.pdf',
+      badge: 'متاح الآن'
+    },
+    {
       id: 'arabic-g8-term1-unit1',
       title: 'الوحدة ١: انتمائي قوّتي',
       desc: 'مذاكرة كاملة من كتاب الوزارة — قواعد ونصوص وقراءة، وامتحان على الوحدة بالإجابات.',
