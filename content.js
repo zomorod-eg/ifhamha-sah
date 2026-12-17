@@ -32,6 +32,16 @@ window.IFHAMHA = {
       level: 'تانية إعدادي',
       href: 'https://i.ibb.co/j9vZbYQW/image-29048a30.jpg',
       badge: 'متاح الآن'
+    },
+    {
+      id: 'science-100-mcq-g9-term1',
+      title: '100 سؤال اختيار من متعدد — العلوم (الترم الأول)',
+      desc: '100 سؤال MCQ على منهج العلوم لتالتة إعدادي، الترم الأول، ومفتاح الإجابات في آخر الملف.',
+      subject: 'علوم',
+      level: 'ثالثة إعدادي',
+      pages: 20,
+      href: 'https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v2/science-100-mcq-g9-term1.pdf',
+      badge: 'متاح الآن'
     }
   ],
 
