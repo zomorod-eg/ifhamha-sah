@@ -474,6 +474,16 @@ window.IFHAMHA = {
       badge: 'متاح الآن'
     },
     {
+      id: 'english-g9-term1-unit5',
+      title: 'الوحدة ٥: التفكير التصميمي (Design Thinking)',
+      desc: 'التفكير التصميمي: قراءة وكتابة وقواعد ومفردات، بنماذج إجابة كاملة.',
+      subject: 'إنجليزي',
+      level: 'ثالثة إعدادي',
+      pages: 10,
+      href: 'https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v33/english-g9-term1-unit5.pdf',
+      badge: 'متاح الآن'
+    },
+    {
       id: 'english-g9-term1-revision',
       title: 'المراجعة النهائية على الوحدات ١–٤ (Final Revision)',
       desc: 'القواعد الأربعة في صفحة، بنك كلمات الوحدات الأربع، وامتحان كامل بنموذج الإجابة.',
