@@ -25,12 +25,73 @@ window.IFHAMHA = {
       badge: 'متاح الآن'
     },
     {
-      id: 'english-g8-term1-8q',
-      title: 'منهج اللغة الإنجليزية — 8 أسئلة صعبة مع الإجابات (الترم الأول)',
-      desc: 'ورقة مراجعة إنجليزي لتانية إعدادي: 8 أسئلة اختيار من متعدد وتصحيح الخطأ، بالإجابات والشرح.',
+      id: 'english-g8-term1-unit1',
+      title: 'الوحدة ١: Gen Alpha',
+      desc: 'مذاكرة كاملة من كتاب الوزارة: قراءة وكتابة وقواعد ومفردات الوحدة، بنماذج إجابة كاملة.',
       subject: 'إنجليزي',
       level: 'تانية إعدادي',
-      href: 'https://i.ibb.co/j9vZbYQW/image-29048a30.jpg',
+      pages: 10,
+      href: 'https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v37/english-g8-term1-unit1.pdf',
+      badge: 'متاح الآن'
+    },
+    {
+      id: 'english-g8-term1-unit2',
+      title: 'الوحدة ٢: My Digital Footprint',
+      desc: 'البصمة الرقمية: قراءة وكتابة وقواعد ومفردات، بنماذج إجابة كاملة.',
+      subject: 'إنجليزي',
+      level: 'تانية إعدادي',
+      pages: 10,
+      href: 'https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v37/english-g8-term1-unit2.pdf',
+      badge: 'متاح الآن'
+    },
+    {
+      id: 'english-g8-term1-unit3',
+      title: 'الوحدة ٣: Facing Challenges',
+      desc: 'مواجهة التحديات: قراءة وكتابة وقواعد ومفردات، بنماذج إجابة كاملة.',
+      subject: 'إنجليزي',
+      level: 'تانية إعدادي',
+      pages: 10,
+      href: 'https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v37/english-g8-term1-unit3.pdf',
+      badge: 'متاح الآن'
+    },
+    {
+      id: 'english-g8-term1-unit4',
+      title: 'الوحدة ٤: Art and Expression',
+      desc: 'الفن والتعبير: قراءة وكتابة وقواعد ومفردات، بنماذج إجابة كاملة.',
+      subject: 'إنجليزي',
+      level: 'تانية إعدادي',
+      pages: 10,
+      href: 'https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v37/english-g8-term1-unit4.pdf',
+      badge: 'متاح الآن'
+    },
+    {
+      id: 'english-g8-term1-unit5',
+      title: 'الوحدة ٥: Around the World',
+      desc: 'حول العالم: قراءة وكتابة وقواعد ومفردات، بنماذج إجابة كاملة.',
+      subject: 'إنجليزي',
+      level: 'تانية إعدادي',
+      pages: 10,
+      href: 'https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v37/english-g8-term1-unit5.pdf',
+      badge: 'متاح الآن'
+    },
+    {
+      id: 'english-g8-term1-unit6',
+      title: 'الوحدة ٦: Young Innovators',
+      desc: 'المبتكرون الصغار: قراءة وكتابة وقواعد ومفردات، بنماذج إجابة كاملة.',
+      subject: 'إنجليزي',
+      level: 'تانية إعدادي',
+      pages: 10,
+      href: 'https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v37/english-g8-term1-unit6.pdf',
+      badge: 'متاح الآن'
+    },
+    {
+      id: 'english-g8-term1-revision',
+      title: 'المراجعة النهائية على الوحدات ١–٦',
+      desc: 'الوحدات الستة في مراجعة واحدة: القواعد، بنك كلمات، وامتحان كامل بنموذج الإجابة.',
+      subject: 'إنجليزي',
+      level: 'تانية إعدادي',
+      pages: 14,
+      href: 'https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v37/english-g8-term1-revision.pdf',
       badge: 'متاح الآن'
     },
     {
