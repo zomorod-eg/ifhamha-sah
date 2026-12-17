@@ -244,6 +244,26 @@ window.IFHAMHA = {
       badge: 'متاح الآن'
     },
     {
+      id: 'science-g8-term1-revision',
+      title: 'مراجعة نهائية',
+      desc: 'خلاصة وحدات الترم الأربع في العلوم مع جداول الفروق — مراجعة نهائية على الترم الأول.',
+      subject: 'علوم',
+      level: 'تانية إعدادي',
+      pages: 10,
+      href: 'https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v22/science-g8-term1-revision.pdf',
+      badge: 'متاح الآن'
+    },
+    {
+      id: 'science-g8-term1-exams',
+      title: 'امتحانات شاملة',
+      desc: '3 امتحانات شاملة على منهج الترم كله بنماذج الإجابة.',
+      subject: 'علوم',
+      level: 'تانية إعدادي',
+      pages: 16,
+      href: 'https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v22/science-g8-term1-exams.pdf',
+      badge: 'متاح الآن'
+    },
+    {
       id: 'science-g9-term1-unit3',
       title: 'الوحدة ٣: تنوع الصفات في الكائنات',
       desc: 'الوراثة وتنوع الصفات في الكائنات — مذاكرة مركزة وامتحان على الوحدة بالإجابات.',
