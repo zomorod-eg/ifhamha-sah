@@ -127,6 +127,16 @@ window.IFHAMHA = {
  badge: 'متاح الآن'
  },
  {
+ id: 'science-g7-lang-term1-practical',
+ title: 'العملي — Science Practical (لغات)',
+ desc: 'التجارب العملية علوم لأولى إعدادي — قسم اللغات (Languages Section): هوفمان، القضيب الإبونيت، الإلكتروسكوب، كائنات وحيدة الخلية، وتمرين توصيل. الصفحات زي ما هي من المدرسة.',
+ subject: 'علوم',
+ level: 'أولى إعدادي',
+ pages: 5,
+ href: 'https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v41/science-g7-lang-term1-practical.pdf',
+ badge: 'جديد'
+ },
+ {
  id: 'science-g7-term1-unit1',
  title: 'الوحدة ١: تركيب الذرة',
  desc: 'تركيب الذرة، الجدول الدوري، المادة وخواصها، والروابط الكيميائية — مذاكرة مركزة وامتحان شامل.',
