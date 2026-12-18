@@ -1333,6 +1333,16 @@ window.IFHAMHA = {
  pages: 18,
  href: 'https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v21/science-g9-term1-exams.pdf',
  badge: 'متاح الآن'
+ },
+ {
+ id: 'math-g4-term1-dec-revision',
+ title: 'مراجعة ديسمبر والمراجعة النهائية',
+ desc: 'مراجعة رياضيات رابعة ابتدائي — الترم الأول: المراجعة العامة، التقييمات الأسبوعية لشهر ديسمبر، الامتحانات العامة، والإجابات النموذجية.',
+ subject: 'رياضيات',
+ level: 'رابعة ابتدائي',
+ pages: 60,
+ href: 'https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v68/math-g4-term1-dec-revision.pdf',
+ badge: 'متاح الآن'
  }
  ],
 
