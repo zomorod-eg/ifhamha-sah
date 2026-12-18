@@ -1341,7 +1341,7 @@ window.IFHAMHA = {
  subject: 'رياضيات',
  level: 'رابعة ابتدائي',
  pages: 60,
- href: 'https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v68/math-g4-term1-dec-revision.pdf',
+ href: 'https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v71/math-g4-term1-dec-revision.pdf',
  badge: 'متاح الآن'
  }
  ],
