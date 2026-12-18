@@ -1340,7 +1340,7 @@ window.IFHAMHA = {
  desc: 'مراجعة رياضيات رابعة ابتدائي — الترم الأول: المراجعة العامة، التقييمات الأسبوعية لشهر ديسمبر، الامتحانات العامة، والإجابات النموذجية.',
  subject: 'رياضيات',
  level: 'رابعة ابتدائي',
- pages: 60,
+ pages: 58,
  href: 'https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v71/math-g4-term1-dec-revision.pdf',
  badge: 'متاح الآن'
  }
