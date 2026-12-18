@@ -1168,7 +1168,7 @@ window.IFHAMHA = {
  level: 'تانية إعدادي',
  pages: 8,
  poster: 'assets/posters/math-g8-term1-revision.jpg',
- href: 'https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v29/math-g8-term1-revision.pdf',
+ href: 'https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v58/math-g8-term1-revision.pdf',
  badge: 'متاح الآن'
  },
  {
