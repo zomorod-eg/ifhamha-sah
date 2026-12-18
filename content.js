@@ -1343,6 +1343,16 @@ window.IFHAMHA = {
  pages: 58,
  href: 'https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v71/math-g4-term1-dec-revision.pdf',
  badge: 'متاح الآن'
+ },
+ {
+ id: 'arabic-g4-term1-models',
+ title: 'النماذج الاسترشادية',
+ desc: 'عربي رابعة ابتدائي — الترم الأول: عشرة نماذج امتحانات، ملحق نصوص الاستماع، ونموذج الإجابة.',
+ subject: 'عربي',
+ level: 'رابعة ابتدائي',
+ pages: 38,
+ href: 'https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v72/arabic-g4-term1-models.pdf',
+ badge: 'متاح الآن'
  }
  ],
 
