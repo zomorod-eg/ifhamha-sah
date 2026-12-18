@@ -1013,7 +1013,7 @@ window.IFHAMHA = {
  subject: 'رياضيات',
  level: 'ستة ابتدائي',
  pages: 13,
- href: 'https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v39/math-p6-term1-unit7.pdf',
+ href: 'https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v62/math-p6-term1-unit7.pdf',
  badge: 'متاح الآن'
  },
  {
