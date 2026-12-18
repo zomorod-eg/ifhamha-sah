@@ -133,7 +133,7 @@ window.IFHAMHA = {
  subject: 'علوم',
  level: 'أولى إعدادي',
  pages: 5,
- href: 'https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v41/science-g7-lang-term1-practical.pdf',
+ href: 'https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v73/science-g7-lang-term1-practical.pdf',
  badge: 'جديد'
  },
  {
