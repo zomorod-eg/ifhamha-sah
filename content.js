@@ -224,7 +224,7 @@ window.IFHAMHA = {
  subject: 'رياضيات',
  level: 'أولى إعدادي',
  pages: 14,
- href: 'https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v42/math-g7-term1-unit4.pdf',
+ href: 'https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v69/math-g7-term1-unit4.pdf',
  badge: 'متاح الآن'
  },
  {
@@ -286,7 +286,7 @@ window.IFHAMHA = {
  level: 'أولى إعدادي',
  pages: 13,
  poster: 'assets/posters/math-g7-term1-revision.jpg',
- href: 'https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v42/math-g7-term1-revision.pdf',
+ href: 'https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v70/math-g7-term1-revision.pdf',
  badge: 'متاح الآن'
  },
  {
