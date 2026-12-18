@@ -1024,7 +1024,7 @@ window.IFHAMHA = {
  level: 'ستة ابتدائي',
  pages: 13,
  poster: 'assets/posters/math-p6-term1-revision.jpg',
- href: 'https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v42/math-p6-term1-revision.pdf',
+ href: 'https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v67/math-p6-term1-revision.pdf',
  badge: 'متاح الآن'
  },
  {
