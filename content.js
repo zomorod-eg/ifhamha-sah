@@ -1178,7 +1178,7 @@ window.IFHAMHA = {
  subject: 'رياضيات',
  level: 'تانية إعدادي',
  pages: 12,
- href: 'https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v29/math-g8-term1-exams.pdf',
+ href: 'https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v59/math-g8-term1-exams.pdf',
  badge: 'متاح الآن'
  },
  {
