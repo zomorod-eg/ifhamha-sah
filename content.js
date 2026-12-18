@@ -137,6 +137,16 @@ window.IFHAMHA = {
  badge: 'جديد'
  },
  {
+ id: 'science-g7-ar-term1-practical',
+ title: 'العملي — العلوم (عام/دمج)',
+ desc: 'التجارب العملية علوم لأولى إعدادي — نسخة عام/دمج: هوفمان، القضيب الإبونيت، الإلكتروسكوب، الكائنات وحيدة الخلية، وتمرين توصيل بالأسماء. الصفحات زي ما هي من المدرسة.',
+ subject: 'علوم',
+ level: 'أولى إعدادي',
+ pages: 3,
+ href: 'https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v74/science-g7-ar-term1-practical.pdf',
+ badge: 'جديد'
+ },
+ {
  id: 'science-g7-term1-unit1',
  title: 'الوحدة ١: تركيب الذرة',
  desc: 'تركيب الذرة، الجدول الدوري، المادة وخواصها، والروابط الكيميائية — مذاكرة مركزة وامتحان شامل.',
