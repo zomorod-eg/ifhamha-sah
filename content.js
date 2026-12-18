@@ -365,8 +365,8 @@ window.IFHAMHA = {
       desc: 'الأعداد والعمليات عليها — مذاكرة مركزة وامتحان على الوحدة بالإجابات.',
       subject: 'رياضيات',
       level: 'تانية إعدادي',
-      pages: 14,
-      href: 'https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v26/math-g8-term1-unit1.pdf',
+      pages: 17,
+      href: 'https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v43/math-g8-term1-unit1.pdf',
       badge: 'متاح الآن'
     },
     {
@@ -910,8 +910,8 @@ window.IFHAMHA = {
       desc: 'المقادير الجبرية — مذاكرة كاملة وامتحان على الوحدة بالإجابات، مع تصحيح المثال المطبوع بغلط في ص٥٢ من كتاب الوزارة.',
       subject: 'رياضيات',
       level: 'ستة ابتدائي',
-      pages: 14,
-      href: 'https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v39/math-p6-term1-unit3.pdf',
+      pages: 17,
+      href: 'https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v43/math-p6-term1-unit3.pdf',
       badge: 'متاح الآن'
     },
     {
@@ -991,8 +991,8 @@ window.IFHAMHA = {
       desc: 'توزيع البيانات — مذاكرة كاملة وامتحان على الوحدة بالإجابات.',
       subject: 'رياضيات',
       level: 'ستة ابتدائي',
-      pages: 14,
-      href: 'https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v39/math-p6-term1-unit6.pdf',
+      pages: 16,
+      href: 'https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v43/math-p6-term1-unit6.pdf',
       badge: 'متاح الآن'
     },
     {
@@ -1012,8 +1012,8 @@ window.IFHAMHA = {
       desc: 'مقاييس النزعة المركزية والانتشار — مذاكرة كاملة وامتحان على الوحدة بالإجابات.',
       subject: 'رياضيات',
       level: 'ستة ابتدائي',
-      pages: 13,
-      href: 'https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v39/math-p6-term1-unit7.pdf',
+      pages: 14,
+      href: 'https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v43/math-p6-term1-unit7.pdf',
       badge: 'متاح الآن'
     },
     {
@@ -1136,8 +1136,8 @@ window.IFHAMHA = {
       desc: 'الجبر والتحليل — مذاكرة مركزة وامتحان على الوحدة بالإجابات.',
       subject: 'رياضيات',
       level: 'تانية إعدادي',
-      pages: 14,
-      href: 'https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v26/math-g8-term1-unit2.pdf',
+      pages: 16,
+      href: 'https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v43/math-g8-term1-unit2.pdf',
       badge: 'متاح الآن'
     },
     {
@@ -1146,8 +1146,8 @@ window.IFHAMHA = {
       desc: 'الهندسة — مذاكرة مركزة وامتحان على الوحدة بالإجابات.',
       subject: 'رياضيات',
       level: 'تانية إعدادي',
-      pages: 14,
-      href: 'https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v26/math-g8-term1-unit3.pdf',
+      pages: 16,
+      href: 'https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v43/math-g8-term1-unit3.pdf',
       badge: 'متاح الآن'
     },
     {
