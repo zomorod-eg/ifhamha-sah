@@ -417,7 +417,7 @@ window.IFHAMHA = {
  subject: 'رياضيات',
  level: 'ثالثة إعدادي',
  pages: 5,
- href: 'https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v42/math-g9-term1-exams-1.pdf',
+ href: 'https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v52/math-g9-term1-exams-1.pdf',
  badge: 'متاح الآن'
  },
  {
@@ -427,7 +427,7 @@ window.IFHAMHA = {
  subject: 'رياضيات',
  level: 'ثالثة إعدادي',
  pages: 5,
- href: 'https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v42/math-g9-term1-exams-2.pdf',
+ href: 'https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v52/math-g9-term1-exams-2.pdf',
  badge: 'متاح الآن'
  },
  {
@@ -437,7 +437,7 @@ window.IFHAMHA = {
  subject: 'رياضيات',
  level: 'ثالثة إعدادي',
  pages: 5,
- href: 'https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v42/math-g9-term1-exams-3.pdf',
+ href: 'https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v52/math-g9-term1-exams-3.pdf',
  badge: 'متاح الآن'
  },
  {
