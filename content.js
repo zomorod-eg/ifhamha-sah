@@ -22,7 +22,6 @@ window.IFHAMHA = {
  level: 'ستة ابتدائي',
  pages: 23,
  href: 'https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v75/namazeg-tarbiya-diniya-p6-term1.pdf',
- poster: 'assets/posters/din-p6-term1-models.jpg',
  badge: 'جديد'
  },
  {
