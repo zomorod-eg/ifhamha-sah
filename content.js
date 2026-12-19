@@ -15,6 +15,17 @@ window.IFHAMHA = {
  */
  files: [
  {
+ id: 'din-p5-term1-models',
+ title: 'نماذج استرشادية — تربية دينية إسلامية',
+ desc: 'عشرة نماذج استرشادية للصف الخامس الابتدائي — الترم الأول: الأسئلة في الأول، والإجابات النموذجية في الآخر بنفس ترقيم الأسئلة، ومنسّقة للموبايل.',
+ subject: 'تربية دينية',
+ level: 'خمسة ابتدائي',
+ pages: 23,
+ href: 'https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v76/namazeg-tarbiya-diniya-p5-term1.pdf',
+ poster: 'assets/posters/din-p5-term1-models.jpg',
+ badge: 'جديد'
+ },
+ {
  id: 'din-p6-term1-models',
  title: 'نماذج استرشادية — تربية دينية إسلامية',
  desc: 'عشرة نماذج استرشادية للصف السادس الابتدائي — الترم الأول: الأسئلة في الأول، والإجابات النموذجية في الآخر بنفس ترقيم الأسئلة، ومنسّقة للموبايل.',
