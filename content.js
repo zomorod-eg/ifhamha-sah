@@ -15,6 +15,17 @@ window.IFHAMHA = {
  */
  files: [
  {
+ id: 'din-p6-term1-models',
+ title: 'نماذج استرشادية — تربية دينية إسلامية',
+ desc: 'عشرة نماذج استرشادية للصف السادس الابتدائي — الترم الأول: الأسئلة في الأول، والإجابات النموذجية في الآخر بنفس ترقيم الأسئلة، ومنسّقة للموبايل.',
+ subject: 'تربية دينية',
+ level: 'ستة ابتدائي',
+ pages: 23,
+ href: 'https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v75/namazeg-tarbiya-diniya-p6-term1.pdf',
+ poster: 'assets/posters/din-p6-term1-models.jpg',
+ badge: 'جديد'
+ },
+ {
  id: 'daqahlia-math-g7-term1-with-answers',
  title: 'نماذج الدقهلية الاسترشادية — بالإجابات',
  desc: 'نماذج رياضيات أولى إعدادي الاسترشادية (الدقهلية) — الترم الأول، مع الإجابات كاملة، ومنسّقة للطباعة.',
